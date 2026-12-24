@@ -176,6 +176,8 @@ pub enum Command {
     BrightnessDown,
     SleepTimer,
     ScreenOff,
+    /// Lights the screen again: what the centre button does in the dark.
+    ScreenOn,
     Wifi,
     Bluetooth,
     OpenMusic,
@@ -191,7 +193,7 @@ pub enum Command {
 
 impl Command {
     /// What the pickers offer, in their order.
-    pub const OFFERED: [Self; 35] = [
+    pub const OFFERED: [Self; 36] = [
         Self::Select,
         Self::Back,
         Self::Home,
@@ -217,6 +219,7 @@ impl Command {
         Self::BrightnessDown,
         Self::SleepTimer,
         Self::ScreenOff,
+        Self::ScreenOn,
         Self::Wifi,
         Self::Bluetooth,
         Self::OpenMusic,
@@ -257,6 +260,7 @@ impl Command {
             Self::BrightnessDown => "Dimmer",
             Self::SleepTimer => "Sleep Timer",
             Self::ScreenOff => "Screen Off",
+            Self::ScreenOn => "Screen On",
             Self::Wifi => "Wi-Fi On/Off",
             Self::Bluetooth => "Bluetooth On/Off",
             Self::OpenMusic => "Open Music",
@@ -299,6 +303,7 @@ impl Command {
             Self::BrightnessDown => "brightness_down",
             Self::SleepTimer => "sleep_timer",
             Self::ScreenOff => "screen_off",
+            Self::ScreenOn => "screen_on",
             Self::Wifi => "wifi",
             Self::Bluetooth => "bluetooth",
             Self::OpenMusic => "open_music",
@@ -349,6 +354,7 @@ impl Command {
             }
             Self::SleepTimer => "Off, 15, 30, 45, 60 minutes: one step each time.",
             Self::ScreenOff => "Turns the screen off; the music plays on.",
+            Self::ScreenOn => "Turns the screen on again.",
             Self::Wifi | Self::Bluetooth => "Turns the radio on or off.",
             Self::OpenMusic
             | Self::OpenAudiobooks
@@ -393,6 +399,7 @@ impl Command {
                 | Self::VolumeUp
                 | Self::VolumeDown
                 | Self::SleepTimer
+                | Self::ScreenOn
         )
     }
 
@@ -415,6 +422,7 @@ impl Command {
             Self::VolumeUp => Action::VolumeUp,
             Self::VolumeDown => Action::VolumeDown,
             Self::ScreenOff => Action::ScreenSleep,
+            Self::ScreenOn => Action::ScreenWake,
             other => Action::Command(other),
         }]
     }
