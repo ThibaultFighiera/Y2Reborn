@@ -949,6 +949,40 @@ fn pan_art(c: &mut Canvas, start: usize) {
     c.animated |= panned;
 }
 
+/// `text` with each accented letter the skin font has no glyph for replaced by its plain
+/// letters, so a word keeps one look. Letters the font has are left alone.
+fn without_missing_accents(text: &str, font: &Font) -> String {
+    let mut out = String::with_capacity(text.len());
+    for ch in text.chars() {
+        if font.glyphs.contains_key(&ch) {
+            out.push(ch);
+            continue;
+        }
+        out.push_str(match ch {
+            'à' | 'â' | 'ä' | 'á' => "a",
+            'é' | 'è' | 'ê' | 'ë' => "e",
+            'î' | 'ï' | 'í' => "i",
+            'ô' | 'ö' | 'ó' => "o",
+            'ù' | 'û' | 'ü' | 'ú' => "u",
+            'ç' => "c",
+            'ÿ' => "y",
+            'œ' => "oe",
+            'À' | 'Â' | 'Ä' | 'Á' => "A",
+            'É' | 'È' | 'Ê' | 'Ë' => "E",
+            'Î' | 'Ï' | 'Í' => "I",
+            'Ô' | 'Ö' | 'Ó' => "O",
+            'Ù' | 'Û' | 'Ü' | 'Ú' => "U",
+            'Ç' => "C",
+            'Œ' => "OE",
+            _ => {
+                out.push(ch);
+                continue;
+            }
+        });
+    }
+    out
+}
+
 /// Moving text (`scroll`, #165): a line wider than its box rests at its start for a moment, then
 /// slides left until the start comes round again after a gap, and rests again. It starts over
 /// whenever it newly appears (another song, another highlighted row). False when it fits.
@@ -1183,6 +1217,11 @@ fn element(c: &mut Canvas, s: &Scene, el: &El, ox: f32, oy: f32, row: Option<&Ro
                     Seg::Var(v) => value.push_str(&s.text(*v, row)),
                 }
             }
+            // A skin draws its own font's glyphs, which never reach the translation in `Canvas`, and
+            // `case` would turn "Settings" into "settings", a text the table does not know.
+            let translated = crate::lang::tr(&value).into_owned();
+            let ui_text = translated != value;
+            let mut value = translated;
             match case {
                 Case::Normal => {}
                 Case::Upper => value = value.to_uppercase(),
@@ -1195,6 +1234,13 @@ fn element(c: &mut Canvas, s: &Scene, el: &El, ox: f32, oy: f32, row: Option<&Ro
                 font: *font,
                 fonts: &s.skin.fonts,
                 tracking: *tracking,
+            };
+            // A letter the skin's font lacks would come from Reborn's font and look out of place
+            // in the middle of a word: in a translated text (titles, labels), draw its plain
+            // letter instead. Song and artist names keep their accents.
+            let value = match w.skin() {
+                Some(font) if ui_text => without_missing_accents(&value, font),
+                _ => value,
             };
             let mut b = at(*b, ox, oy);
             let only = |var: Var| matches!(text.as_slice(), [Seg::Var(v)] if *v == var);

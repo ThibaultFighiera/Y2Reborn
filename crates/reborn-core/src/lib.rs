@@ -937,6 +937,11 @@ pub struct Settings {
     /// Whether lists continue at the other end (Beta 8.18; Menus by default).
     #[serde(default)]
     pub wrap_around: WrapAround,
+    /// The language of Reborn's own text: the code of a language file (`fr` for `fr.tsv`), empty
+    /// for English. Settings from before the choice existed, and a code whose file is gone, read
+    /// as English.
+    #[serde(default)]
+    pub language: String,
     /// What the wheel and its buttons do while the screen is off (Beta 8.18).
     #[serde(default)]
     pub screen_off_buttons: ScreenOffButtons,
@@ -1342,6 +1347,7 @@ impl Default for Settings {
             now_playing_wheel: NowPlayingWheel::Volume,
             artists_list: ArtistsList::All,
             wrap_around: WrapAround::Menus,
+            language: String::new(),
             screen_off_buttons: ScreenOffButtons::Buttons,
             buttons: Default::default(),
             haptics: Haptics::Off,
@@ -1703,6 +1709,8 @@ pub enum Effect {
     SetButtons(Box<buttons::ButtonSettings>),
     SetArtistsList(ArtistsList),
     SetWrapAround(WrapAround),
+    /// The next language of the Language row, after the player has read the language files again.
+    NextLanguage,
     /// Fast Scrolling's settings, saved at once (the sliders move them live).
     SetFastScroll(FastScroll),
     SetHaptics(Haptics),
@@ -2650,6 +2658,24 @@ mod tests {
         assert!(!s.zone_auto());
         s.time_zone_auto = Some(true);
         assert!(s.zone_auto());
+    }
+
+    #[test]
+    fn language_defaults_to_english_survives_old_settings_and_keeps_its_code() {
+        assert_eq!(Settings::default().language, "");
+        let mut json = serde_json::to_value(Settings::default()).unwrap();
+        if let Some(map) = json.as_object_mut() {
+            map.remove("language");
+        }
+        let old: Settings = serde_json::from_value(json).unwrap();
+        assert_eq!(old.language, "");
+        let french = Settings {
+            language: "fr".into(),
+            ..Settings::default()
+        };
+        let back: Settings =
+            serde_json::from_str(&serde_json::to_string(&french).unwrap()).unwrap();
+        assert_eq!(back.language, "fr");
     }
 }
 

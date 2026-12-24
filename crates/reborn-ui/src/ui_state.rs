@@ -6,6 +6,7 @@ impl Ui {
     /// Restore it before the caller executes effects; never clone every Track
     /// merely to satisfy disjoint borrowing of navigation and the library.
     pub fn model_action(&mut self, model: &mut AppModel, action: Action) -> Effect {
+        crate::lang::set(&model.settings.language);
         let tracks = std::mem::take(&mut model.library.tracks);
         let effect = self.action(model, &tracks, action);
         model.library.tracks = tracks;
@@ -417,6 +418,7 @@ impl Ui {
     /// turning over. Returns whether the screen needs redrawing; a spinner
     /// on screen keeps turning through `animating`.
     pub fn observe(&mut self, m: &AppModel) -> bool {
+        crate::lang::set(&m.settings.language);
         let before = (
             self.usb_state,
             self.alert.clone(),

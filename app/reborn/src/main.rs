@@ -8,6 +8,7 @@ mod diagnostics;
 mod eq_files;
 mod fm;
 mod graphics_recovery;
+mod lang_files;
 mod lyrics;
 mod main_loop;
 mod meter;

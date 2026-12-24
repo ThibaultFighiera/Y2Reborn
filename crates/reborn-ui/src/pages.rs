@@ -1509,6 +1509,12 @@ fn system_menu(ui: &Ui, m: &AppModel) -> Page {
         row("Date & Time", "date_time", crate::date_time::summary(ui, m))
             .with_kind(RowKind::Chevron),
     );
+    // One press steps to the next language; each is named in itself.
+    rows.push(row(
+        "Language",
+        "language",
+        crate::lang::label(&m.settings.language),
+    ));
     if let Some(reports) = &m.platform.snapshot.reports {
         rows.push(
             row(

@@ -346,6 +346,11 @@ const HELP: &[Help] = &[
     ),
     help("time_zone", "Where you are, for the clock.", ""),
     help(
+        "language",
+        "The language of menus and messages. Music keeps its own names.",
+        "",
+    ),
+    help(
         "error_reports",
         "Send the player's logs to the developer when something goes wrong.",
         "",

@@ -344,6 +344,7 @@ impl Ui {
                 Effect::None
             }
             k if k.starts_with("set:") => crate::customize::chosen(m, k)?,
+            "language" => Effect::NextLanguage,
             "wrap_around" => Effect::SetWrapAround(m.settings.wrap_around.next()),
             "home_audiobooks" => Effect::SetAudiobooksOnHome(!m.settings.audiobooks_on_home),
             "audiobook_series" => Effect::SetAudiobookSeries(!m.settings.audiobook_series),

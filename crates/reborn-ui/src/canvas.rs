@@ -609,6 +609,8 @@ impl Canvas {
         color: u32,
         tracking: f32,
     ) -> f32 {
+        let text = crate::lang::tr(text);
+        let text = &*text;
         if color & 0xFF == 0 {
             return text::width_tracked(face, text, tracking);
         }

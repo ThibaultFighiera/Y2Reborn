@@ -575,6 +575,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             .unwrap_or_else(|| "out/product-ui-v3-preview-quads".into()),
     );
     fs::create_dir_all(&output)?;
+    // `REBORN_LANG=fr REBORN_LANGUAGES=assets/languages`: every state in that language file.
+    if let (Ok(code), Ok(dir)) = (
+        std::env::var("REBORN_LANG"),
+        std::env::var("REBORN_LANGUAGES"),
+    ) {
+        let text = fs::read_to_string(PathBuf::from(dir).join(format!("{code}.tsv")))?;
+        reborn_ui::lang::install(&[(code, text)]);
+    }
     // `--skin DIR`: every state in that skin; the atlas is written next to
     // the quads for render_previews.py.
     let skin = match &skin_dir {

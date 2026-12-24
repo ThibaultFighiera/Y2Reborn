@@ -2157,6 +2157,7 @@ fn settings_has_eight_places_and_each_setting_has_one_home() {
             "software_update",
             "device_name",
             "date_time",
+            "language",
             "maintenance",
             "about"
         ]

@@ -1,0 +1,743 @@
+# Name: <language name, written in that language>
+# English<TAB>translation. A {} stands for a number. Text with no entry is shown in English.
+Now Playing	Now Playing
+Now playing	Now playing
+Playing	Playing
+Recently Played	Recently Played
+Most Played	Most Played
+Nothing Played Yet	Nothing Played Yet
+Songs show up here once you have listened to them.	Songs show up here once you have listened to them.
+Audiobooks	Audiobooks
+Audiobook	Audiobook
+Audiobook Series	Audiobook Series
+Continue	Continue
+Start Over	Start Over
+Options	Options
+Mark as Finished	Mark as Finished
+Forget Progress	Forget Progress
+Headphone Jack	Headphone Jack
+Chapter {} of {}	Chapter {} of {}
+{} of {}	{} of {}
+{} of {} songs	{} of {} songs
+Artists	Artists
+Artist	Artist
+1 artist	1 artist
+{} artists	{} artists
+Songs	Songs
+1 song	1 song
+{} songs	{} songs
+{} Songs	{} Songs
+Folders	Folders
+Internal Storage	Internal Storage
+Internal	Internal
+SD Card	SD Card
+No Genre	No Genre
+Play All	Play All
+Shuffle All	Shuffle All
+Show All {} Songs	Show All {} Songs
+See All {} Songs	See All {} Songs
+1 book	1 book
+{} books	{} books
+{} videos	{} videos
+Videos	Videos
+No books yet	No books yet
+No videos yet	No videos yet
+No Music Yet	No Music Yet
+Connect Y2 to a computer and copy songs to Internal Storage or the SD card.	Connect Y2 to a computer and copy songs to Internal Storage or the SD card.
+Finding Your Music…	Finding Your Music…
+Your library appears here as music is found.	Your library appears here as music is found.
+Reads all your music again. Usually not needed: new files are found by themselves.	Reads all your music again. Usually not needed: new files are found by themselves.
+Scan for Music	Scan for Music
+{} new songs added	{} new songs added
+1 new song added	1 new song added
+SD card removed	SD card removed
+SD card removed · reinsert it	SD card removed · reinsert it
+Song Info	Song Info
+Title	Title
+Length	Length
+File	File
+Location	Location
+Lossless	Lossless
+Next	Next
+Up Next	Up Next
+Queue	Queue
+History	History
+Moving	Moving
+{} Selected	{} Selected
+Add to Playlist…	Add to Playlist…
+Go to Album	Go to Album
+Go to Artist	Go to Artist
+Save Up Next as Playlist…	Save Up Next as Playlist…
+Clear Queue	Clear Queue
+Clear Up Next	Clear Up Next
+Off	Off
+On	On
+Shuffle	Shuffle
+Repeat	Repeat
+Add to Favorites	Add to Favorites
+Remove from Favorites	Remove from Favorites
+Play Next	Play Next
+Add to Queue	Add to Queue
+Move	Move
+Remove from Queue	Remove from Queue
+Done	Done
+Play	Play
+Sleep Timer	Sleep Timer
+Sleeps in {} min	Sleeps in {} min
+Turn the wheel to choose. Select starts it; Back cancels.	Turn the wheel to choose. Select starts it; Back cancels.
+Turn the wheel to choose. Select keeps it; Back cancels.	Turn the wheel to choose. Select keeps it; Back cancels.
+{} min left	{} min left
+{} h left	{} h left
+{} h {} min left	{} h {} min left
+Track Position	Track Position
+Turn to seek	Turn to seek
+Select to confirm	Select to confirm
+Back to cancel	Back to cancel
+Select to change	Select to change
+Back	Back
+Select	Select
+Home	Home
+Hold	Hold
+Press	Press
+Settings	Settings
+Music	Music
+Search	Search
+Recently added	Recently added
+Recently Added	Recently Added
+Sound	Sound
+Display & Skin	Display & Skin
+Buttons & Wheel	Buttons & Wheel
+Library	Library
+Battery	Battery
+System	System
+Equalizer off	Equalizer off
+Reborn Default	Reborn Default
+Headphones, speakers and cars: pair, connect and choose their sound.	Headphones, speakers and cars: pair, connect and choose their sound.
+Updates, the player's name, the clock, reports, resets and About.	Updates, the player's name, the clock, reports, resets and About.
+Connected	Connected
+Paired	Paired
+Not paired	Not paired
+Search for Devices	Search for Devices
+Pair with This Device?	Pair with This Device?
+Pair	Pair
+Cancel	Cancel
+Couldn't Connect	Couldn't Connect
+Try Again	Try Again
+Keep the headphones close.	Keep the headphones close.
+Wi-Fi Is Off	Wi-Fi Is Off
+Turn it on to sync the clock and get updates.	Turn it on to sync the clock and get updates.
+Saved	Saved
+Secured	Secured
+Open	Open
+Wi-Fi Password	Wi-Fi Password
+space	space
+Join	Join
+Wrong password	Wrong password
+Connect to Wi-Fi	Connect to Wi-Fi
+Connecting…	Connecting…
+Downloading…	Downloading…
+No matches	No matches
+No Matches	No Matches
+Check the spelling, or type less of the name.	Check the spelling, or type less of the name.
+Artist, album or song	Artist, album or song
+Results appear as you type	Results appear as you type
+Radio Search	Radio Search
+Station name	Station name
+Shape the sound with a preset, your own bands or a headphone profile.	Shape the sound with a preset, your own bands or a headphone profile.
+Bass Boost	Bass Boost
+Treble Boost	Treble Boost
+Equalizer	Equalizer
+Normalize Volume	Normalize Volume
+Center	Center
+Centre	Centre
+Gapless	Gapless
+Gapless Playback	Gapless Playback
+Playback	Playback
+Output	Output
+Flat	Flat
+Vocal	Vocal
+Custom	Custom
+Headphone Profile	Headphone Profile
+Crossfade	Crossfade
+{} seconds	{} seconds
+1 minute	1 minute
+Left +{} dB	Left +{} dB
+Right +{} dB	Right +{} dB
+Where music plays: headphone jack, speaker or Bluetooth, and the jack's settings.	Where music plays: headphone jack, speaker or Bluetooth, and the jack's settings.
+More: AutoEQ ParametricEQ.txt files in an EQ folder on Internal Storage or the SD card.	More: AutoEQ ParametricEQ.txt files in an EQ folder on Internal Storage or the SD card.
+Speaker	Speaker
+Medium	Medium
+Headphone Level	Headphone Level
+Fast	Fast
+Low	Low
+High	High
+Slow	Slow
+DAC Filter	DAC Filter
+Music plays on this Bluetooth device.	Music plays on this Bluetooth device.
+Low suits earphones and IEMs, Medium most headphones, High hard-to-drive headphones. The volume changes with it, so the music stays as loud.	Low suits earphones and IEMs, Medium most headphones, High hard-to-drive headphones. The volume changes with it, so the music stays as loud.
+Fast, Phase Compensated	Fast, Phase Compensated
+Slow, Phase Compensated	Slow, Phase Compensated
+Nonoversampling	Nonoversampling
+How the headphone DAC filters between samples. Fast is the usual choice.	How the headphone DAC filters between samples. Fast is the usual choice.
+Sound Quality	Sound Quality
+Which codec to use. Auto picks the best one the headphones support.	Which codec to use. Auto picks the best one the headphones support.
+Codec Preference	Codec Preference
+No pause between songs that run into each other, as on live albums.	No pause between songs that run into each other, as on live albums.
+Brightness	Brightness
+Select, then turn the wheel to set it. Select again to keep it.	Select, then turn the wheel to set it. Select again to keep it.
+Screen Off After	Screen Off After
+Skin	Skin
+Smooth Scrolling	Smooth Scrolling
+Time Zone	Time Zone
+{} time zones	{} time zones
+Date & Time	Date & Time
+The time comes from the internet while Wi-Fi is connected.	The time comes from the internet while Wi-Fi is connected.
+The time zone and the clock. With Wi-Fi the time sets itself.	The time zone and the clock. With Wi-Fi the time sets itself.
+Hour	Hour
+Never	Never
+The screen turns off after this long without a button press.	The screen turns off after this long without a button press.
+How long the screen stays on after your last button press.	How long the screen stays on after your last button press.
+Battery Saver	Battery Saver
+At {} %	At {} %
+Turns on by itself at {} % on the battery: a dimmer screen, off after {} s.	Turns on by itself at {} % on the battery: a dimmer screen, off after {} s.
+Dims the screen, turns it off sooner and stops animations. Music isn't affected.	Dims the screen, turns it off sooner and stops animations. Music isn't affected.
+How full the battery is, and Battery Saver for longer listening.	How full the battery is, and Battery Saver for longer listening.
+Estimated Charge	Estimated Charge
+Status	Status
+On battery	On battery
+How Reborn looks: its own dark or light look, or an installed skin.	How Reborn looks: its own dark or light look, or an installed skin.
+Reborn Light	Reborn Light
+Big Type	Big Type
+Storage	Storage
+{} GB free	{} GB free
+{} GB used of {} GB	{} GB used of {} GB
+{} GB free of {} GB	{} GB free of {} GB
+{} GB	{} GB
+{} MB	{} MB
+{} KB	{} KB
+{} of {} KB	{} of {} KB
+{} of {} MB	{} of {} MB
+{} MB/s	{} MB/s
+{} d	{} d
+{} d {} h	{} d {} h
+Used	Used
+From a Computer	From a Computer
+Ready	Ready
+Storage Usage	Storage Usage
+Other	Other
+Playlists, art, other files	Playlists, art, other files
+Repair SD Card	Repair SD Card
+Has errors	Has errors
+Playing only	Playing only
+Not set up	Not set up
+Your old files are kept	Your old files are kept
+Set Up Internal Storage	Set Up Internal Storage
+{} old files	{} old files
+Connect a charger and restart	Connect a charger and restart
+You get {} GB for music. The old Innioasis storage and every file on it are erased: copy them to a computer first (the Old Storage drive). The player restarts afterwards.	You get {} GB for music. The old Innioasis storage and every file on it are erased: copy them to a computer first (the Old Storage drive). The player restarts afterwards.
+Set Up Internal Storage?	Set Up Internal Storage?
+Set Up Now	Set Up Now
+Not Enough Space for That File	Not Enough Space for That File
+Use system.img from the Innioasis zip (about {} MB), or copy it into a folder named Firmware on the SD card.	Use system.img from the Innioasis zip (about {} MB), or copy it into a folder named Firmware on the SD card.
+Needs repair	Needs repair
+Check it on a computer	Check it on a computer
+Not playing	Not playing
+Fixes the card so music can be added again. Damaged files may be shortened or removed; the rest stays. Keep the player charging or above {} %.	Fixes the card so music can be added again. Damaged files may be shortened or removed; the rest stays. Keep the player charging or above {} %.
+Repair SD Card?	Repair SD Card?
+Repair	Repair
+Look for a new version of Y2Linux and install it over Wi-Fi.	Look for a new version of Y2Linux and install it over Wi-Fi.
+Update available	Update available
+Software Update	Software Update
+Reset & Maintenance	Reset & Maintenance
+About	About
+The name cars, phones and headphones show for this player.	The name cars, phones and headphones show for this player.
+Up to date	Up to date
+Name	Name
+What cars and headphones show (empty: Y2Linux)	What cars and headphones show (empty: Y2Linux)
+Save	Save
+Error Reports	Error Reports
+Last report (sent by you) waiting to send.	Last report (sent by you) waiting to send.
+Send Error Reports	Send Error Reports
+What Is Sent	What Is Sent
+Send Report Now	Send Report Now
+Save Report	Save Report
+Install ID	Install ID
+Give this ID when you report a problem.	Give this ID when you report a problem.
+Saves the logs to Internal Storage or the SD card for you to send.	Saves the logs to Internal Storage or the SD card for you to send.
+What Is Saved	What Is Saved
+Last report saved to Internal Storage, Error Reports folder.	Last report saved to Internal Storage, Error Reports folder.
+The player's logs, settings and hardware details. Never your music, names, Wi-Fi, Bluetooth or accounts. Attach the file to an issue on GitHub.	The player's logs, settings and hardware details. Never your music, names, Wi-Fi, Bluetooth or accounts. Attach the file to an issue on GitHub.
+If something goes wrong, the player can send a report over Wi-Fi: logs and technical details, never your music, names or accounts. Change it in About & Updates.	If something goes wrong, the player can send a report over Wi-Fi: logs and technical details, never your music, names or accounts. Change it in About & Updates.
+Help Improve Y2Linux?	Help Improve Y2Linux?
+No Thanks	No Thanks
+Send Reports	Send Reports
+Collect	Collect
+Clean	Clean
+Send	Send
+Collecting Logs	Collecting Logs
+Starting…	Starting…
+The player's logs, settings and hardware details.	The player's logs, settings and hardware details.
+This takes about ten seconds.	This takes about ten seconds.
+Removing Personal Details	Removing Personal Details
+Wi-Fi, Bluetooth, accounts and music names are taken out.	Wi-Fi, Bluetooth, accounts and music names are taken out.
+A few seconds left	A few seconds left
+Sending the Report	Sending the Report
+Saving to SD Card	Saving to SD Card
+Into the Error Reports folder.	Into the Error Reports folder.
+Device	Device
+The version of Reborn, the player's software.	The version of Reborn, the player's software.
+Licenses	Licenses
+Wi-Fi Needs the Radio Firmware	Wi-Fi Needs the Radio Firmware
+Connect the player to a computer and copy system.img from the Innioasis Y2 firmware package to the Firmware drive.	Connect the player to a computer and copy system.img from the Innioasis Y2 firmware package to the Firmware drive.
+That File Isn't the Y2 Firmware	That File Isn't the Y2 Firmware
+Use system.img from the Innioasis Y2 firmware package (v{}). Delete the copied file and copy the right one.	Use system.img from the Innioasis Y2 firmware package (v{}). Delete the copied file and copy the right one.
+Downloading {} Beta {}	Downloading {} Beta {}
+Checking {} Beta {}	Checking {} Beta {}
+Download	Download
+Check	Check
+Install	Install
+About {} seconds left	About {} seconds left
+Making sure the download is complete and genuine.	Making sure the download is complete and genuine.
+This takes a few seconds.	This takes a few seconds.
+Ready to Install	Ready to Install
+Version {} Beta {} is downloaded. The player restarts to install it. It takes about a minute.	Version {} Beta {} is downloaded. The player restarts to install it. It takes about a minute.
+Install Now	Install Now
+Cancel Update	Cancel Update
+Update Notifications	Update Notifications
+What's New	What's New
+What's new	What's new
+Preparing to Install…	Preparing to Install…
+Keep the player charging	Keep the player charging
+{}% left. Charge soon to keep playing.	{}% left. Charge soon to keep playing.
+Battery Low	Battery Low
+Battery low	Battery low
+Battery {}%	Battery {}%
+Couldn't reach the update server. Try again in a moment.	Couldn't reach the update server. Try again in a moment.
+Wheel	Wheel
+Read     Back	Read     Back
+Quick Menu	Quick Menu
+Restart	Restart
+Hold to Turn Off	Hold to Turn Off
+Power Off	Power Off
+Turn the wheel, then Select	Turn the wheel, then Select
+Connected to a computer	Connected to a computer
+Copying files from the computer…	Copying files from the computer…
+Computer	Computer
+USB File Transfer	USB File Transfer
+Open Y2 on your computer to copy music.	Open Y2 on your computer to copy music.
+Stop	Stop
+Favorites	Favorites
+Favorite	Favorite
+Popular	Popular
+Most listened worldwide	Most listened worldwide
+Countries	Countries
+Stations from every country	Stations from every country
+Jazz, rock, news and more	Jazz, rock, news and more
+Find a station by name	Find a station by name
+My Stations	My Stations
+Your .m3u and .pls lists	Your .m3u and .pls lists
+FM Radio	FM Radio
+Internet Radio	Internet Radio
+Stations from around the world	Stations from around the world
+Search Again	Search Again
+Find stations here	Find stations here
+Searching for Stations… {}%	Searching for Stations… {}%
+Wired headphones are the antenna: keep them plugged in.	Wired headphones are the antenna: keep them plugged in.
+No FM Stations Found	No FM Stations Found
+Plug in wired headphones – their cable is the antenna – stretch the cable out, then search again.	Plug in wired headphones – their cable is the antenna – stretch the cable out, then search again.
+Hide FM Radio	Hide FM Radio
+Radio needs the internet	Radio needs the internet
+No stations yet	No stations yet
+Station Info	Station Info
+Country	Country
+Language	Language
+Votes	Votes
+Homepage	Homepage
+LIVE	LIVE
+Live	Live
+Home Menu	Home Menu
+Browsing	Browsing
+Copy music from a phone	Copy music from a phone
+Wi-Fi Share	Wi-Fi Share
+Copy music over Wi-Fi	Copy music over Wi-Fi
+Scan the code, or open	Scan the code, or open
+on the same Wi-Fi.	on the same Wi-Fi.
+Then enter the code	Then enter the code
+{} files received	{} files received
+Stop Sharing	Stop Sharing
+Wi-Fi Share Needs Wi-Fi	Wi-Fi Share Needs Wi-Fi
+Connect the player to the same network as your phone or computer.	Connect the player to the same network as your phone or computer.
+Scan a code	Scan a code
+Connect with Your Phone	Connect with Your Phone
+Sign In with Password	Sign In with Password
+Also Write .scrobbler.log	Also Write .scrobbler.log
+Sign in to Last.fm	Sign in to Last.fm
+Account	Account
+Show Now Playing	Show Now Playing
+{} plays waiting	{} plays waiting
+Send Now	Send Now
+Disconnect	Disconnect
+New Playlist	New Playlist
+New Playlist…	New Playlist…
+Name it, then add songs from anywhere	Name it, then add songs from anywhere
+Missing Song	Missing Song
+Not on the player	Not on the player
+{} not on the player	{} not on the player
+Add to Playlist	Add to Playlist
+Songs are added at the end.	Songs are added at the end.
+Playlist name	Playlist name
+Create	Create
+Pause and rest the player	Pause and rest the player
+Sleep	Sleep
+Run read-only checks	Run read-only checks
+Health	Health
+Network	Network
+Buttons	Buttons
+Hold Time	Hold Time
+Fast Scrolling	Fast Scrolling
+Wheel Click	Wheel Click
+Haptics	Haptics
+How long you hold a button before its hold action starts.	How long you hold a button before its hold action starts.
+What each button does in menus, on Now Playing and with the screen off.	What each button does in menus, on Now Playing and with the screen off.
+Albums A to Z by title, or each artist's albums together.	Albums A to Z by title, or each artist's albums together.
+By Title	By Title
+Sort Albums	Sort Albums
+Oldest First	Oldest First
+Artist's Albums	Artist's Albums
+All Artists	All Artists
+Artists List	Artists List
+Letters Start	Letters Start
+Letters Stay	Letters Stay
+How long the letter stays after you stop. Turning back meanwhile goes by letter.	How long the letter stays after you stop. Turning back meanwhile goes by letter.
+Letters in Album Views	Letters in Album Views
+Whether Albums and Cover Flow step by letter on a fast spin.	Whether Albums and Cover Flow step by letter on a fast spin.
+Reborn Default is always here to go back to.	Reborn Default is always here to go back to.
+Layout	Layout
+As Reborn Default	As Reborn Default
+In Menus	In Menus
+On Now Playing	On Now Playing
+Screen Off	Screen Off
+A light tick on each button press.	A light tick on each button press.
+Light	Light
+Strong	Strong
+With the screen off. Power always wakes the player.	With the screen off. Power always wakes the player.
+With the screen off. Power and the centre button wake the player.	With the screen off. Power and the centre button wake the player.
+One Hand	One Hand
+{} buttons changed	{} buttons changed
+lists and pages	lists and pages
+Fast Forward	Fast Forward
+Turn to pick a button, or press it. Select changes it.	Turn to pick a button, or press it. Select changes it.
+in the pocket	in the pocket
+Play/Pause	Play/Pause
+Nothing	Nothing
+Changed	Changed
+while it plays	while it plays
+Wheel Clockwise	Wheel Clockwise
+Turn	Turn
+What Next does in menus.	What Next does in menus.
+Straight to Home.	Straight to Home.
+As in Menus	As in Menus
+With the screen off only Play/Pause and the volume buttons work.	With the screen off only Play/Pause and the volume buttons work.
+Pocket	Pocket
+Wheel Seeks	Wheel Seeks
+Use Default	Use Default
+Which places Home shows, and in which order.	Which places Home shows, and in which order.
+With Smooth Scrolling, rows slide when a list scrolls, which is easier to follow. Off, lists jump a row at a time, which some people find calmer and faster. Out of the box: On.	With Smooth Scrolling, rows slide when a list scrolls, which is easier to follow. Off, lists jump a row at a time, which some people find calmer and faster. Out of the box: On.
+Restore Default	Restore Default
+Hold the centre button on an item to move it.	Hold the centre button on an item to move it.
+Starting System	Starting System
+Setting the Clock	Setting the Clock
+Starting Wi-Fi	Starting Wi-Fi
+Starting Reborn	Starting Reborn
+Couldn't Start	Couldn't Start
+Hold Power for {} seconds,	Hold Power for {} seconds,
+then turn it on again.	then turn it on again.
+Saving Your Place	Saving Your Place
+Closing	Closing
+Shutting Down	Shutting Down
+Battery Empty	Battery Empty
+Your place is saved. Charge to continue.	Your place is saved. Charge to continue.
+Charging	Charging
+Hold Power to turn on	Hold Power to turn on
+Charged	Charged
+Charging Paused	Charging Paused
+Battery too low to start	Battery too low to start
+Preparing Storage	Preparing Storage
+Setting Up Storage	Setting Up Storage
+Keeping Your Old Files	Keeping Your Old Files
+Preparing Internal Storage	Preparing Internal Storage
+Moving Your Old Files	Moving Your Old Files
+Internal Storage Ready	Internal Storage Ready
+Starting Power	Starting Power
+Starting Bluetooth	Starting Bluetooth
+Starting Connectivity	Starting Connectivity
+Loading Music Library	Loading Music Library
+Starting Audio	Starting Audio
+Release to start	Release to start
+1  Point your phone's	1  Point your phone's
+   camera at the code.	   camera at the code.
+2  Allow Y2Reborn.	2  Allow Y2Reborn.
+3  This page continues	3  This page continues
+   by itself.	   by itself.
+News	News
+The language of menus and messages. Music keeps its own names.	The language of menus and messages. Music keeps its own names.
+The network for updates, radio, Wi-Fi Share, Last.fm and the clock.	The network for updates, radio, Wi-Fi Share, Last.fm and the clock.
+The equalizer, the volume, what plays between songs and where.	The equalizer, the volume, what plays between songs and where.
+Brightness, when the screen turns off, the skin and list motion.	Brightness, when the screen turns off, the skin and list motion.
+What the buttons do, the hold time, wheel clicks and vibration.	What the buttons do, the hold time, wheel clicks and vibration.
+Home, how lists are sorted, storage, Wi-Fi Share and Last.fm.	Home, how lists are sorted, storage, Wi-Fi Share and Last.fm.
+How music is sent to Bluetooth headphones and speakers.	How music is sent to Bluetooth headphones and speakers.
+Lowers the quality by itself when the connection weakens, so music doesn't cut out.	Lowers the quality by itself when the connection weakens, so music doesn't cut out.
+High sounds better but needs a stronger connection and uses more battery.	High sounds better but needs a stronger connection and uses more battery.
+Higher sounds better but needs a stronger connection. Keep the player close.	Higher sounds better but needs a stronger connection. Keep the player close.
+Plays every song about equally loud, so quiet albums need no turning up.	Plays every song about equally loud, so quiet albums need no turning up.
+Moves the sound towards the left or the right ear.	Moves the sound towards the left or the right ear.
+What happens between songs: no gap, or a crossfade.	What happens between songs: no gap, or a crossfade.
+The end of a song fades into the start of the next one.	The end of a song fades into the start of the next one.
+Music plays from the headphone jack, or the speaker while nothing is plugged in.	Music plays from the headphone jack, or the speaker while nothing is plugged in.
+Plays on the built-in speaker while no headphones are plugged in.	Plays on the built-in speaker while no headphones are plugged in.
+How strongly the jack drives your headphones. Higher suits big headphones.	How strongly the jack drives your headphones. Higher suits big headphones.
+A small difference in the treble from the player's DAC chip.	A small difference in the treble from the player's DAC chip.
+Lists glide from row to row, in skins too. Off: rows jump.	Lists glide from row to row, in skins too. Off: rows jump.
+A soft tick on each wheel step while no music plays.	A soft tick on each wheel step while no music plays.
+A short buzz on each button press.	A short buzz on each button press.
+Whether a list goes on at the top after its last row.	Whether a list goes on at the top after its last row.
+When a fast spin steps through long lists by letter, and for how long.	When a fast spin steps through long lists by letter, and for how long.
+How fast you spin before a long list steps by letter. Easier: a gentle spin.	How fast you spin before a long list steps by letter. Easier: a gentle spin.
+How albums, artists and audiobooks are listed and sorted.	How albums, artists and audiobooks are listed and sorted.
+Albums and audiobooks as covers sliding past, or as a list.	Albums and audiobooks as covers sliding past, or as a list.
+How an artist's albums are ordered, on their page and in Albums by artist.	How an artist's albums are ordered, on their page and in Albums by artist.
+Everyone who sings on a song, or only each album's artist.	Everyone who sings on a song, or only each album's artist.
+A series as one row that opens its books, in series order.	A series as one row that opens its books, in series order.
+Whether Radio offers FM. Turn it off on a player that receives no FM.	Whether Radio offers FM. Turn it off on a player that receives no FM.
+How full Internal Storage and the SD card are, and the SD card's tools.	How full Internal Storage and the SD card are, and the SD card's tools.
+Copy music from a phone or computer over Wi-Fi, without a cable.	Copy music from a phone or computer over Wi-Fi, without a cable.
+Send what you listen to to your Last.fm profile.	Send what you listen to to your Last.fm profile.
+Where you are, for the clock.	Where you are, for the clock.
+Send the player's logs to the developer when something goes wrong.	Send the player's logs to the developer when something goes wrong.
+Reset settings, forget networks or pairings, rebuild the library or clear the cache.	Reset settings, forget networks or pairings, rebuild the library or clear the cache.
+The version, the player's details and the licenses.	The version, the player's details and the licenses.
+Every Reborn setting goes back to how it came. Music and playlists stay.	Every Reborn setting goes back to how it came. Music and playlists stay.
+Removes the saved networks and their passwords.	Removes the saved networks and their passwords.
+Removes every pairing. Pair your headphones again afterwards.	Removes every pairing. Pair your headphones again afterwards.
+Forgets the library and reads every music file again. Takes a while.	Forgets the library and reads every music file again. Takes a while.
+Removes saved copies of covers. They come back as you browse.	Removes saved copies of covers. They come back as you browse.
+The licenses of Reborn and the system's parts.	The licenses of Reborn and the system's parts.
+Which button does what. Power always sleeps, wakes and opens the Quick Menu.	Which button does what. Power always sleeps, wakes and opens the Quick Menu.
+Bluetooth sends music in a codec: SBC works with everything, AAC suits AirPods and iPhones' headphones, LDAC suits Sony headphones. Auto picks the best one both sides support, and is the right choice for most people.	Bluetooth sends music in a codec: SBC works with everything, AAC suits AirPods and iPhones' headphones, LDAC suits Sony headphones. Auto picks the best one both sides support, and is the right choice for most people.
+Auto lets the player and the headphones agree on the best codec they share. Choose a codec yourself only if one sounds better to you or a device misbehaves with the automatic choice. A change applies when nothing plays; the headphones reconnect once.	Auto lets the player and the headphones agree on the best codec they share. Choose a codec yourself only if one sounds better to you or a device misbehaves with the automatic choice. A change applies when nothing plays; the headphones reconnect once.
+High encodes the music with more effort and at up to 320 kbit/s. That keeps the processor busier, so the battery drains faster and the player gets warmer. Standard is the default.	High encodes the music with more effort and at up to 320 kbit/s. That keeps the processor busier, so the battery drains faster and the player gets warmer. Standard is the default.
+LDAC's highest quality needs the headphones close and little Wi-Fi around. If the music cuts out, choose a lower quality or turn Auto Rate on.	LDAC's highest quality needs the headphones close and little Wi-Fi around. If the music cuts out, choose a lower quality or turn Auto Rate on.
+The equalizer makes some frequencies louder or quieter: more bass, clearer voices, less harsh treble. A headphone profile corrects a known model of headphones. The speaker, the headphone jack and each Bluetooth device keep an equalizer of their own, and the player switches by itself.	The equalizer makes some frequencies louder or quieter: more bass, clearer voices, less harsh treble. A headphone profile corrects a known model of headphones. The speaker, the headphone jack and each Bluetooth device keep an equalizer of their own, and the player switches by itself.
+Many music files carry how loud they were mastered (ReplayGain). With this on, the player evens those differences out, so a quiet old album and a loud new one play at about the same volume. Files without that information play as they are.	Many music files carry how loud they were mastered (ReplayGain). With this on, the player evens those differences out, so a quiet old album and a loud new one play at about the same volume. Files without that information play as they are.
+Balance makes one side quieter, for hearing that differs between the ears or headphones that are louder on one side. The centre plays both sides equally.	Balance makes one side quieter, for hearing that differs between the ears or headphones that are louder on one side. The centre plays both sides equally.
+Some albums are recorded as one stream: live concerts, DJ mixes, classical works. Gapless Playback plays one song straight into the next without the short silence between files.	Some albums are recorded as one stream: live concerts, DJ mixes, classical works. Gapless Playback plays one song straight into the next without the short silence between files.
+Crossfade overlaps songs: the end of one fades out while the next fades in, as on the radio. It suits playlists of single songs; on albums that run into each other, Gapless Playback is the better choice.	Crossfade overlaps songs: the end of one fades out while the next fades in, as on the radio. It suits playlists of single songs; on albums that run into each other, Gapless Playback is the better choice.
+With this on, music plays from the player's own speaker when nothing is in the headphone jack. Off, the player stays silent until headphones are plugged in.	With this on, music plays from the player's own speaker when nothing is in the headphone jack. Off, the player stays silent until headphones are plugged in.
+The DAC filter shapes the very top of the treble. The differences are small and many people hear none. Fast is the usual choice; Slow sounds a little softer; NOS leaves the filter out.	The DAC filter shapes the very top of the treble. The differences are small and many people hear none. Fast is the usual choice; Slow sounds a little softer; NOS leaves the filter out.
+The screen turns off after this long without a button press; the music plays on. A short time saves battery. Never keeps the screen on and drains the battery faster.	The screen turns off after this long without a button press; the music plays on. A short time saves battery. Never keeps the screen on and drains the battery faster.
+Reborn and Reborn Light are the player's own looks. Skins change everything you see, from Home to Now Playing; the player comes with several, and more can be copied into the Skins folder on Internal Storage.	Reborn and Reborn Light are the player's own looks. Skins change everything you see, from Home to Now Playing; the player comes with several, and more can be copied into the Skins folder on Internal Storage.
+With Smooth Scrolling, rows slide when a list scrolls, which is easier to follow. Off, lists jump a row at a time, which some people find calmer and faster.	With Smooth Scrolling, rows slide when a list scrolls, which is easier to follow. Off, lists jump a row at a time, which some people find calmer and faster.
+Choose a ready-made layout or change single buttons. Changes stay a draft until you save them, and a new layout must be confirmed with the new buttons, so you can always get back.	Choose a ready-made layout or change single buttons. Changes stay a draft until you save them, and a new layout must be confirmed with the new buttons, so you can always get back.
+Wheel Click plays a quiet tick for each step of the wheel, as on a classic iPod. It stays silent while music plays, so it never sounds over your songs.	Wheel Click plays a quiet tick for each step of the wheel, as on a classic iPod. It stays silent while music plays, so it never sounds over your songs.
+Haptics lets the player buzz briefly when you press a button, so you feel each press. It costs a little battery.	Haptics lets the player buzz briefly when you press a button, so you feel each press. It costs a little battery.
+With wrap around, turning past the last row of a list goes back to the first. Menus Only does it in Home, Music and Settings; the library's long lists stop at their ends.	With wrap around, turning past the last row of a list goes back to the first. Menus Only does it in Home, Music and Settings; the library's long lists stop at their ends.
+Spin the wheel quickly in Songs, Artists, Albums or Folders and the list steps a letter at a time. Easier brings the letters with a gentler, shorter spin; Harder needs a quicker, longer one, so a quick turn still moves row by row.	Spin the wheel quickly in Songs, Artists, Albums or Folders and the list steps a letter at a time. Easier brings the letters with a gentler, shorter spin; Harder needs a quicker, longer one, so a quick turn still moves row by row.
+While the letter shows, each step of the wheel goes to the next or the previous letter, so you can turn back when you went past the one you wanted. Longer gives you more time to turn back; shorter returns to rows sooner.	While the letter shows, each step of the wheel goes to the next or the previous letter, so you can turn back when you went past the one you wanted. Longer gives you more time to turn back; shorter returns to rows sooner.
+Off, Albums and Cover Flow never jump by letter: a fast spin moves two albums at a time, so you can browse by the covers. The other long lists keep their letters.	Off, Albums and Cover Flow never jump by letter: a fast spin moves two albums at a time, so you can browse by the covers. The other long lists keep their letters.
+Cover Flow shows albums as covers you turn through with the wheel. Off, Albums is a list with small covers, which is quicker in a large library.	Cover Flow shows albums as covers you turn through with the wheel. Off, Albums is a list with small covers, which is quicker in a large library.
+All Artists lists everyone named on a song, guests included. Album Artists lists only the artist each album belongs to, which keeps a large library shorter.	All Artists lists everyone named on a song, guests included. Album Artists lists only the artist each album belongs to, which keeps a large library shorter.
+The player looks for new and changed music by itself after a computer or Wi-Fi Share has copied files. Scan for Music reads every folder again, for when something is missing; in a large library it takes a few minutes.	The player looks for new and changed music by itself after a computer or Wi-Fi Share has copied files. Scan for Music reads every folder again, for when something is missing; in a large library it takes a few minutes.
+Lists Wrap Around	Lists Wrap Around
+Menus Only	Menus Only
+Every list stops at its ends.	Every list stops at its ends.
+Home, Music and Settings go round; the library stops at its ends.	Home, Music and Settings go round; the library stops at its ends.
+Every list goes round, the library too.	Every list goes round, the library too.
+Cover Flow	Cover Flow
+By Artist	By Artist
+Album Artists Only	Album Artists Only
+Newest First	Newest First
+By release year, the first album at the top.	By release year, the first album at the top.
+By release year, the latest album at the top.	By release year, the latest album at the top.
+By album title.	By album title.
+No buzz.	No buzz.
+A firm tick on each button press.	A firm tick on each button press.
+Search for stations	Search for stations
+Search for Stations	Search for Stations
+Set Date & Time	Set Date & Time
+Edit Search	Edit Search
+All Songs	All Songs
+Go to Playlist	Go to Playlist
+Go to Folder	Go to Folder
+Go to Search	Go to Search
+Go to Genre	Go to Genre
+Go to Songs	Go to Songs
+Mark as Not Finished	Mark as Not Finished
+Save Changes	Save Changes
+Discard Changes	Discard Changes
+Delete This Layout	Delete This Layout
+Back to Reborn Default	Back to Reborn Default
+Nothing Playing	Nothing Playing
+Choose an album, artist or song to start listening.	Choose an album, artist or song to start listening.
+Browse Music	Browse Music
+Loading lyrics…	Loading lyrics…
+Unable to read lyrics	Unable to read lyrics
+No lyrics found	No lyrics found
+Playback stopped	Playback stopped
+End of Chapter	End of Chapter
+End of Song	End of Song
+End of Book	End of Book
+End of Queue	End of Queue
+Power Off?	Power Off?
+Your queue and position are saved.	Your queue and position are saved.
+Sign In	Sign In
+Other Network	Other Network
+Rename Playlist	Rename Playlist
+Network name	Network name
+Run Checks	Run Checks
+Latest Result	Latest Result
+Network Check	Network Check
+Build Information	Build Information
+Reset Reborn Settings	Reset Reborn Settings
+Music and playlists stay	Music and playlists stay
+Forget Wi-Fi Networks	Forget Wi-Fi Networks
+Saved passwords are removed	Saved passwords are removed
+Remove Bluetooth Pairings	Remove Bluetooth Pairings
+Pair your devices again	Pair your devices again
+Rebuild Music Library	Rebuild Music Library
+Re-read every music file	Re-read every music file
+Clear Cache	Clear Cache
+Removes saved artwork copies	Removes saved artwork copies
+With Wi-Fi the player sets the time by itself.	With Wi-Fi the player sets the time by itself.
+{} Jan {}, {}:{}	{} Jan {}, {}:{}
+{} Feb {}, {}:{}	{} Feb {}, {}:{}
+{} Mar {}, {}:{}	{} Mar {}, {}:{}
+{} Apr {}, {}:{}	{} Apr {}, {}:{}
+{} May {}, {}:{}	{} May {}, {}:{}
+{} Jun {}, {}:{}	{} Jun {}, {}:{}
+{} Jul {}, {}:{}	{} Jul {}, {}:{}
+{} Aug {}, {}:{}	{} Aug {}, {}:{}
+{} Sep {}, {}:{}	{} Sep {}, {}:{}
+{} Oct {}, {}:{}	{} Oct {}, {}:{}
+{} Nov {}, {}:{}	{} Nov {}, {}:{}
+{} Dec {}, {}:{}	{} Dec {}, {}:{}
+Everywhere	Everywhere
+Other Network…	Other Network…
+Getting network address…	Getting network address…
+Checking password…	Checking password…
+Searching for networks…	Searching for networks…
+Searching…	Searching…
+Wi-Fi Is Starting…	Wi-Fi Is Starting…
+Wi-Fi becomes available a few seconds after the player starts.	Wi-Fi becomes available a few seconds after the player starts.
+Bluetooth Is Starting…	Bluetooth Is Starting…
+Bluetooth becomes available a few seconds after the player starts.	Bluetooth becomes available a few seconds after the player starts.
+Bluetooth Is Off	Bluetooth Is Off
+Turn it on to listen with wireless headphones.	Turn it on to listen with wireless headphones.
+Not in range	Not in range
+No internet	No internet
+Not supported	Not supported
+WPA3 only	WPA3 only
+Needs a login	Needs a login
+Unsupported security	Unsupported security
+No networks found. Move closer to your router and search again.	No networks found. Move closer to your router and search again.
+Network not found. Move closer and try again.	Network not found. Move closer and try again.
+Couldn't search. Try again.	Couldn't search. Try again.
+Connected to Wi-Fi, but couldn't get a network address.	Connected to Wi-Fi, but couldn't get a network address.
+Network connected, but internet name lookup isn't working.	Network connected, but internet name lookup isn't working.
+No devices found. Put your headphones in pairing mode.	No devices found. Put your headphones in pairing mode.
+No Bluetooth audio device connected. Pair a device to listen wirelessly.	No Bluetooth audio device connected. Pair a device to listen wirelessly.
+Finishing pairing…	Finishing pairing…
+Connecting audio…	Connecting audio…
+Not connected	Not connected
+Use for Audio	Use for Audio
+Connect Automatically	Connect Automatically
+Forget Device	Forget Device
+Change Password	Change Password
+Forget Network	Forget Network
+Bluetooth Codec	Bluetooth Codec
+SBC Auto Rate	SBC Auto Rate
+AAC Quality	AAC Quality
+AAC Auto Rate	AAC Auto Rate
+LDAC Quality	LDAC Quality
+LDAC Auto Rate	LDAC Auto Rate
+Loading…	Loading…
+Checking…	Checking…
+Working…	Working…
+Finishing…	Finishing…
+Setting up…	Setting up…
+Starting system	Starting system
+Preparing storage	Preparing storage
+Setting up storage	Setting up storage
+Internal Storage ready	Internal Storage ready
+Setting the clock	Setting the clock
+Starting power	Starting power
+Starting connectivity	Starting connectivity
+Loading music library	Loading music library
+Starting audio	Starting audio
+Saving your place	Saving your place
+Shutting down	Shutting down
+Preparing to Sleep…	Preparing to Sleep…
+Waking…	Waking…
+Sleep Now	Sleep Now
+Turn Off Screen	Turn Off Screen
+Fully charged	Fully charged
+Low Battery	Low Battery
+Battery Critically Low	Battery Critically Low
+Checking Storage…	Checking Storage…
+Storage Almost Full	Storage Almost Full
+Storage Running Low	Storage Running Low
+Storage Problem	Storage Problem
+Not Set	Not Set
+Ready to install	Ready to install
+Checking the Update	Checking the Update
+Downloading Update	Downloading Update
+Downloading Update…	Downloading Update…
+Checking for Updates…	Checking for Updates…
+Check for Updates	Check for Updates
+Update Available	Update Available
+Update Now	Update Now
+Finishing the Update…	Finishing the Update…
+Connect the Charger	Connect the Charger
+Update Didn't Finish	Update Didn't Finish
+Restart and Install	Restart and Install
+Raise Volume	Raise Volume
+Playback Speed	Playback Speed
+Nothing Up Next	Nothing Up Next
+Stop Radio	Stop Radio
+Back to Radio	Back to Radio
+Loading Stations…	Loading Stations…
+Couldn't Load Stations	Couldn't Load Stations
+Tuning in…	Tuning in…
+Previous Chapter	Previous Chapter
+Next Chapter	Next Chapter
+Sleeps after chapter	Sleeps after chapter
+Sleeps after song	Sleeps after song
+Sleeps after book	Sleeps after book
+Sleeps after queue	Sleeps after queue
+Release to cancel	Release to cancel
+Added to Favorites	Added to Favorites
+Removed from Favorites	Removed from Favorites
+Clear Playlist	Clear Playlist
+Delete Playlist	Delete Playlist
+Remove from Playlist	Remove from Playlist
+Looking for playlists…	Looking for playlists…
+Select Songs…	Select Songs…
+Song Not Found	Song Not Found
+Nothing Here	Nothing Here
+Nothing waiting	Nothing waiting
+Scanning…	Scanning…
+Scan Didn't Finish	Scan Didn't Finish
+Sending…	Sending…
+Refreshing Music…	Refreshing Music…
+Copying Files…	Copying Files…
+Advanced USB Transfer	Advanced USB Transfer
+Preparing PC Transfer…	Preparing PC Transfer…
+File Transfer Interrupted	File Transfer Interrupted
+Checking Connection…	Checking Connection…
+Starting Wi-Fi Share…	Starting Wi-Fi Share…
+Receiving…	Receiving…
+Short	Short
+Easiest	Easiest
+Hardest	Hardest
+Screen On	Screen On
+Turns the screen on again.	Turns the screen on again.

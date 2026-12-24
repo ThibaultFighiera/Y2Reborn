@@ -22,6 +22,15 @@ impl Runtime {
         result
     }
     fn run_effect(&mut self, e: Effect) -> Result<(), String> {
+        // Beside effect_inner, which is past the code-quality ceiling and may not grow.
+        if matches!(e, Effect::NextLanguage) {
+            // A file may have been copied since the last scan: look again before stepping.
+            self.scan_languages();
+            self.model.settings.language = reborn_ui::lang::next(&self.model.settings.language);
+            self.dirty.mark_render();
+            self.checkpoint();
+            return Ok(());
+        }
         // Holding Previous/Next seeks every 90 ms: steps are collected and
         // applied once, so they never meet a restart still in progress.
         if let Effect::Seek(direction) = e {
@@ -127,7 +136,7 @@ impl Runtime {
             self.lost_peer = None;
         }
         match e {
-            Effect::None => {}
+            Effect::None | Effect::NextLanguage => {}
             Effect::Platform(task) => self.on_platform(task)?,
             Effect::StopPlayback => {
                 self.pause();

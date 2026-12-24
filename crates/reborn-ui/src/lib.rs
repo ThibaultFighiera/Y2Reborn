@@ -36,6 +36,7 @@ pub use playlists_ui::{is_favorites as playlists_is_favorites, PlaylistsView};
 mod actions;
 mod context_menus;
 mod drawing;
+pub mod lang;
 mod navigation;
 mod rows;
 mod screens;

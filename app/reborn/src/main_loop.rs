@@ -392,6 +392,8 @@ pub(crate) fn run() -> Result<(), String> {
         .map(|s| s.key().to_owned())
         .collect();
     rt.lastfm_view();
+    // The saved language may be a file: read the folders before the first screen is drawn.
+    rt.scan_languages();
     if !rt.model.settings.theme.is_empty() {
         let id = rt.model.settings.theme.clone();
         // A skin on a missing SD card or a refused skin falls back to Reborn's
@@ -2119,6 +2121,7 @@ impl MainLoop {
                     let g = rt.model.generation;
                     rt.model.apply(Event::SourceChanged(sources.clone()));
                     rt.retry_saved_skin();
+                    rt.scan_languages();
                     rt.ui.invalidate_catalog();
                     rt.ui.forget_missing_covers();
                     if let Some(worker) = &mut rt.thumbs {

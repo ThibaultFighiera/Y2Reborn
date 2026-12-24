@@ -153,6 +153,8 @@ fn source_advance(face: Face, source: Option<Source>) -> f32 {
 }
 
 pub fn width_tracked(face: Face, text: &str, tracking: f32) -> f32 {
+    let text = crate::lang::tr(text);
+    let text = &*text;
     let mut total = 0f32;
     let mut count = 0f32;
     for cluster in clusters::clusters(text) {
@@ -168,6 +170,8 @@ pub fn width(face: Face, text: &str) -> f32 {
 
 /// `text` cut to `max_width` with a trailing ellipsis when it does not fit.
 pub fn fit(face: Face, text: &str, max_width: f32) -> String {
+    let text = crate::lang::tr(text);
+    let text = &*text;
     let clean: String = text
         .chars()
         .filter(|c| !c.is_control())
@@ -195,6 +199,8 @@ pub fn fit(face: Face, text: &str, max_width: f32) -> String {
 /// Split `text` into at most `lines` lines of at most `max_width`; the last
 /// line is cut with an ellipsis when text remains.
 pub fn wrap(face: Face, text: &str, max_width: f32, lines: usize) -> Vec<String> {
+    let text = crate::lang::tr(text);
+    let text = &*text;
     let mut out = vec![];
     let mut remaining = text.trim();
     while !remaining.is_empty() && out.len() < lines {

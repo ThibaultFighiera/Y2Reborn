@@ -3,6 +3,7 @@ use crate::*;
 
 impl Ui {
     pub fn draw(&self, m: &AppModel, tracks: &[Track], has_art: bool) -> Vec<Quad> {
+        crate::lang::set(&m.settings.language);
         self.motion.begin_frame();
         self.spinner_drawn.set(false);
         glyph_cache::begin_frame();
