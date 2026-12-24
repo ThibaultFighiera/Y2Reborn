@@ -22,8 +22,13 @@ fn now_playing_falls_back_to_the_menus_and_the_dark_does_not() {
         layout.resolve(Layer::NowPlaying, WheelForward, Gesture::Press),
         Command::VolumeUp
     );
+    // The centre lights the screen again; everything else on it waits for the screen.
     assert_eq!(
         layout.resolve(Layer::ScreenOff, Select, Gesture::Press),
+        Command::ScreenOn
+    );
+    assert_eq!(
+        layout.resolve(Layer::ScreenOff, Select, Gesture::Hold),
         Command::Nothing
     );
     assert_eq!(
@@ -237,17 +242,12 @@ fn screen_on_is_offered_lights_the_screen_and_may_be_given_in_the_dark() {
     use Control::*;
     assert!(Command::OFFERED.contains(&C::ScreenOn));
     assert_eq!(C::ScreenOn.actions(1), vec![Action::ScreenWake]);
-    // Nothing changes by default: the centre stays inert with the screen off.
+    // Given to another button, it works in the dark and the layout still passes the check.
     let mut layout = Layout::default();
-    assert_eq!(
-        layout.resolve(Layer::ScreenOff, Select, Gesture::Press),
-        C::Nothing
-    );
-    // Given to a button, it works in the dark and the layout still passes the check.
-    layout.set(Layer::ScreenOff, Select, Gesture::Press, Some(C::ScreenOn));
+    layout.set(Layer::ScreenOff, Next, Gesture::Hold, Some(C::ScreenOn));
     assert_eq!(layout.check(), Ok(()));
     assert_eq!(
-        layout.resolve(Layer::ScreenOff, Select, Gesture::Press),
+        layout.resolve(Layer::ScreenOff, Next, Gesture::Hold),
         C::ScreenOn
     );
 }

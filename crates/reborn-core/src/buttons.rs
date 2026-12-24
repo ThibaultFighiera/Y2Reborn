@@ -502,7 +502,7 @@ impl Default for Layout {
             (Menus, VolumeDown, Press, C::VolumeDown),
             (NowPlaying, WheelForward, Press, C::VolumeUp),
             (NowPlaying, WheelBack, Press, C::VolumeDown),
-            (ScreenOff, Select, Press, C::Nothing),
+            (ScreenOff, Select, Press, C::ScreenOn),
             (ScreenOff, Select, Hold, C::Nothing),
             (ScreenOff, Back, Press, C::Nothing),
             (ScreenOff, Back, Hold, C::Nothing),
@@ -716,6 +716,7 @@ pub fn built_in() -> Vec<(&'static str, &'static str, &'static str, Layout)> {
             "Pocket",
             "With the screen off only Play/Pause and the volume buttons work.",
             with(&[
+                (ScreenOff, Select, Press, C::Nothing),
                 (ScreenOff, Previous, Press, C::Nothing),
                 (ScreenOff, Previous, Hold, C::Nothing),
                 (ScreenOff, Next, Press, C::Nothing),
@@ -884,7 +885,7 @@ impl Layout {
         match dark {
             ScreenOffButtons::Buttons => {}
             ScreenOffButtons::Locked => {
-                for control in [Previous, Next, PlayPause] {
+                for control in [Select, Previous, Next, PlayPause] {
                     layout.set(ScreenOff, control, Press, Some(C::Nothing));
                     layout.set(ScreenOff, control, Hold, Some(C::Nothing));
                 }

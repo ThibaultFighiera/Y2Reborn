@@ -2348,7 +2348,8 @@ mod tests {
             hold(&mut router, Previous),
             vec![Action::SeekBackward, Action::SeekBackward]
         );
-        assert!(tap(&mut router, Select).is_empty());
+        // The centre only lights the screen again; the wheel rests.
+        assert_eq!(tap(&mut router, Select), vec![Action::ScreenWake]);
         assert!(turn(&mut router).is_empty());
         // Locked: nothing on the wheel, a hold does not seek either.
         router.set_screen_off_buttons(ScreenOffButtons::Locked);
@@ -2409,13 +2410,10 @@ mod tests {
             input,
             kernel_mono_us: None,
         };
-        router.route(
-            &event(NormalizedInput::Press(PhysicalControl::Select)),
-            false,
-        );
+        router.route(&event(NormalizedInput::Press(PhysicalControl::Back)), false);
         assert!(router
             .route(
-                &event(NormalizedInput::Release(PhysicalControl::Select)),
+                &event(NormalizedInput::Release(PhysicalControl::Back)),
                 true
             )
             .is_empty());

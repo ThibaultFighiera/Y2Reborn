@@ -547,7 +547,9 @@ fn main_hint(key: &str) -> Option<&'static str> {
         "btn_save" => "Checks the buttons, then asks you to keep them.",
         "btn_discard" => "Forget the changes not saved.",
         "btn_delete" => "Remove this layout and use Reborn Default.",
-        "customize:buttons:screen_off" => "With the screen off. Power always wakes the player.",
+        "customize:buttons:screen_off" => {
+            "With the screen off. Power and the centre button wake the player."
+        }
         k if k.starts_with("customize:buttons:") => {
             "Which button does what. Power always sleeps, wakes and opens the Quick Menu."
         }
