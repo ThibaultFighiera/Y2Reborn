@@ -378,6 +378,16 @@ mod tests {
     }
 
     #[test]
+    fn the_shipped_french_file_names_itself_and_parses() {
+        let text = include_str!("../../../assets/languages/fr.tsv");
+        assert_eq!(pack_name(text).as_deref(), Some("Français"));
+        assert_eq!(
+            parse(text).get("Settings").map(String::as_str),
+            Some("Réglages")
+        );
+    }
+
+    #[test]
     fn the_language_row_steps_through_english_then_each_file_and_back() {
         let codes: Vec<String> = ["", "de", "fr"].map(String::from).into();
         assert_eq!(next_in(&codes, ""), "de");

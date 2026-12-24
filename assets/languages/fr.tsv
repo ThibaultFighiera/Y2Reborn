@@ -1,0 +1,787 @@
+# Name: Français
+# English<TAB>French. A {} stands for a number. Text with no entry is shown in English.
+# Home and library
+Now Playing	En lecture
+Now playing	En lecture
+Playing	En lecture
+Recently Played	Écoutés récemment
+Most Played	Les plus écoutés
+Nothing Played Yet	Rien n'a encore été lu
+Songs show up here once you have listened to them.	Les titres apparaissent ici une fois écoutés.
+Audiobooks	Livres audio
+Audiobook	Livre audio
+Audiobook Series	Séries de livres audio
+Continue	Continuer
+Start Over	Recommencer
+Options	Options
+Mark as Finished	Marquer comme terminé
+Forget Progress	Oublier la progression
+Headphone Jack	Prise casque
+Chapter {} of {}	Chapitre {} sur {}
+{} of {}	{} sur {}
+{} of {} songs	{} sur {} titres
+Artists	Artistes
+Artist	Artiste
+1 artist	1 artiste
+{} artists	{} artistes
+Songs	Titres
+1 song	1 titre
+{} songs	{} titres
+{} Songs	{} titres
+Folders	Dossiers
+Internal Storage	Stockage interne
+Internal	Interne
+SD Card	Carte SD
+No Genre	Sans genre
+Play All	Tout lire
+Shuffle All	Tout en aléatoire
+Show All {} Songs	Afficher les {} titres
+See All {} Songs	Voir les {} titres
+1 book	1 livre
+{} books	{} livres
+{} videos	{} vidéos
+Videos	Vidéos
+No books yet	Pas encore de livres
+No videos yet	Pas encore de vidéos
+No Music Yet	Pas encore de musique
+Connect Y2 to a computer and copy songs to Internal Storage or the SD card.	Branchez le Y2 à un ordinateur et copiez des titres sur le stockage interne ou la carte SD.
+Finding Your Music…	Recherche de votre musique…
+Your library appears here as music is found.	Votre bibliothèque apparaît ici au fur et à mesure.
+Reads all your music again. Usually not needed: new files are found by themselves.	Relit toute votre musique. Rarement utile : les nouveaux fichiers sont détectés seuls.
+Scan for Music	Scanner
+{} new songs added	{} nouveaux titres ajoutés
+1 new song added	1 nouveau titre ajouté
+SD card removed	Carte SD retirée
+SD card removed · reinsert it	Carte SD retirée · réinsérez-la
+Song Info	Infos du titre
+Title	Titre
+Length	Durée
+File	Fichier
+Location	Emplacement
+Lossless	Sans perte
+
+# Now Playing and queue
+Next	Suivant
+Up Next	À suivre
+Queue	File d'attente
+History	Historique
+Moving	Déplacement
+{} Selected	{} sélectionnés
+Add to Playlist…	Ajouter à une playlist…
+Go to Album	Aller à l'album
+Go to Artist	Aller à l'artiste
+Save Up Next as Playlist…	Enregistrer la suite en playlist…
+Clear Queue	Vider la file d'attente
+Clear Up Next	Vider la suite
+Off	Désactivé
+On	Activé
+Shuffle	Aléatoire
+Repeat	Répéter
+Add to Favorites	Ajouter aux favoris
+Remove from Favorites	Retirer des favoris
+Play Next	Lire ensuite
+Add to Queue	Ajouter à la file
+Move	Déplacer
+Remove from Queue	Retirer de la file
+Done	Terminé
+Play	Lire
+Sleep Timer	Minuteur
+Sleeps in {} min	Arrêt dans {} min
+Turn the wheel to choose. Select starts it; Back cancels.	Tournez la molette pour choisir. Valider lance, Retour annule.
+Turn the wheel to choose. Select keeps it; Back cancels.	Tournez la molette pour choisir. Valider confirme, Retour annule.
+{} min left	Reste {} min
+{} h left	Reste {} h
+{} h {} min left	Reste {} h {} min
+Track Position	Position dans le titre
+Turn to seek	Tourner pour avancer
+Select to confirm	Valider pour confirmer
+Back to cancel	Retour pour annuler
+Select to change	Valider pour modifier
+Back	Retour
+Select	Valider
+Home	Accueil
+Hold	Maintien
+Press	Appui
+
+# Settings
+Settings	Réglages
+Music	Musique
+Search	Recherche
+Recently added	Ajouts récents
+Recently Added	Ajouts récents
+Sound	Son
+Display & Skin	Affichage
+Buttons & Wheel	Boutons
+Library	Bibliothèque
+Battery	Batterie
+System	Système
+Equalizer off	Égaliseur désactivé
+Reborn Default	Par défaut
+Headphones, speakers and cars: pair, connect and choose their sound.	Casques, enceintes et voitures : associer, connecter et choisir leur son.
+Updates, the player's name, the clock, reports, resets and About.	Mises à jour, nom du lecteur, horloge, rapports, réinitialisations et À propos.
+Connected	Connecté
+Paired	Associé
+Not paired	Non associé
+Search for Devices	Rechercher des appareils
+Pair with This Device?	Associer cet appareil ?
+Pair	Associer
+Cancel	Annuler
+Couldn't Connect	Connexion impossible
+Try Again	Réessayer
+Keep the headphones close.	Gardez le casque à proximité.
+Wi-Fi Is Off	Wi-Fi désactivé
+Turn it on to sync the clock and get updates.	Activez-le pour régler l'horloge et recevoir les mises à jour.
+Saved	Enregistré
+Secured	Sécurisé
+Open	Ouvert
+Wi-Fi Password	Mot de passe Wi-Fi
+space	espace
+Join	Rejoindre
+Wrong password	Mot de passe incorrect
+Connect to Wi-Fi	Se connecter au Wi-Fi
+Connecting…	Connexion…
+Downloading…	Téléchargement…
+
+# Search
+No matches	Aucun résultat
+No Matches	Aucun résultat
+Check the spelling, or type less of the name.	Vérifiez l'orthographe ou tapez moins du nom.
+Artist, album or song	Artiste, album ou titre
+Results appear as you type	Les résultats s'affichent pendant la saisie
+Radio Search	Recherche radio
+Station name	Nom de la station
+
+# Sound
+Shape the sound with a preset, your own bands or a headphone profile.	Façonnez le son avec un préréglage, vos propres bandes ou un profil de casque.
+Bass Boost	Renfort des basses
+Treble Boost	Renfort des aigus
+Equalizer	Égaliseur
+Normalize Volume	Normaliser le volume
+Center	Centre
+Centre	Centre
+Gapless	Sans coupure
+Gapless Playback	Lecture sans coupure
+Playback	Lecture
+Output	Sortie
+Flat	Neutre
+Vocal	Voix
+Custom	Personnalisé
+Headphone Profile	Profil de casque
+Crossfade	Fondu enchaîné
+{} seconds	{} secondes
+1 minute	1 minute
+Left +{} dB	Gauche +{} dB
+Right +{} dB	Droite +{} dB
+Where music plays: headphone jack, speaker or Bluetooth, and the jack's settings.	Où la musique est lue : prise casque, haut-parleur ou Bluetooth, et réglages de la prise.
+More: AutoEQ ParametricEQ.txt files in an EQ folder on Internal Storage or the SD card.	Plus : fichiers AutoEQ ParametricEQ.txt dans un dossier EQ du stockage interne ou de la carte SD.
+Speaker	Haut-parleur
+Medium	Moyen
+Headphone Level	Niveau du casque
+Fast	Rapide
+Low	Bas
+High	Haut
+Slow	Lent
+DAC Filter	Filtre DAC
+Music plays on this Bluetooth device.	La musique est lue sur cet appareil Bluetooth.
+Low suits earphones and IEMs, Medium most headphones, High hard-to-drive headphones. The volume changes with it, so the music stays as loud.	Bas convient aux écouteurs et IEM, Moyen à la plupart des casques, Haut aux casques difficiles à alimenter. Le volume s'ajuste en conséquence : la musique garde le même niveau.
+Fast, Phase Compensated	Rapide, phase compensée
+Slow, Phase Compensated	Lent, phase compensée
+Nonoversampling	Sans suréchantillonnage
+How the headphone DAC filters between samples. Fast is the usual choice.	Comment le DAC du casque filtre entre les échantillons. Rapide est le choix habituel.
+Sound Quality	Qualité du son
+Which codec to use. Auto picks the best one the headphones support.	Quel codec utiliser. Auto choisit le meilleur pris en charge par le casque.
+Codec Preference	Préférence de codec
+No pause between songs that run into each other, as on live albums.	Pas de pause entre les titres enchaînés, comme sur les albums live.
+
+# Display and time
+Brightness	Luminosité
+Select, then turn the wheel to set it. Select again to keep it.	Appuyez sur Valider, tournez la molette, puis Valider pour garder.
+Screen Off After	Veille écran
+Skin	Thème
+Smooth Scrolling	Défil. fluide
+Time Zone	Fuseau horaire
+{} time zones	{} fuseaux horaires
+Date & Time	Date et heure
+The time comes from the internet while Wi-Fi is connected.	L'heure vient d'internet quand le Wi-Fi est connecté.
+The time zone and the clock. With Wi-Fi the time sets itself.	Le fuseau horaire et l'horloge. Avec le Wi-Fi, l'heure se règle toute seule.
+Hour	Heure
+Never	Jamais
+The screen turns off after this long without a button press.	L'écran s'éteint après ce délai sans appui sur un bouton.
+How long the screen stays on after your last button press.	Durée d'allumage de l'écran après le dernier appui.
+Battery Saver	Économie
+At {} %	À {} %
+Turns on by itself at {} % on the battery: a dimmer screen, off after {} s.	S'active seul à {} % de batterie : écran plus sombre, extinction après {} s.
+Dims the screen, turns it off sooner and stops animations. Music isn't affected.	Assombrit l'écran, l'éteint plus tôt et arrête les animations. La musique n'est pas affectée.
+How full the battery is, and Battery Saver for longer listening.	Niveau de la batterie, et économiseur pour écouter plus longtemps.
+Estimated Charge	Charge estimée
+Status	État
+On battery	Sur batterie
+How Reborn looks: its own dark or light look, or an installed skin.	L'apparence de Reborn : son thème sombre ou clair, ou un thème installé.
+Reborn Light	Reborn clair
+Big Type	Gros caractères
+
+# Storage
+Storage	Stockage
+{} GB free	{} Go libres
+{} GB used of {} GB	{} Go utilisés sur {} Go
+{} GB free of {} GB	{} Go libres sur {} Go
+{} GB	{} Go
+{} MB	{} Mo
+{} KB	{} Ko
+{} of {} KB	{} sur {} Ko
+{} of {} MB	{} sur {} Mo
+{} MB/s	{} Mo/s
+{} d	{} j
+{} d {} h	{} j {} h
+Used	Utilisé
+From a Computer	Depuis un ordinateur
+Ready	Prêt
+Storage Usage	Utilisation du stockage
+Other	Autres
+Playlists, art, other files	Playlists, pochettes, autres fichiers
+Repair SD Card	Réparer la carte SD
+Has errors	Erreurs détectées
+Playing only	Lecture seule
+Not set up	Non configuré
+Your old files are kept	Vos anciens fichiers sont conservés
+Set Up Internal Storage	Configurer le stockage interne
+{} old files	{} anciens fichiers
+Connect a charger and restart	Branchez un chargeur et redémarrez
+You get {} GB for music. The old Innioasis storage and every file on it are erased: copy them to a computer first (the Old Storage drive). The player restarts afterwards.	{} Go pour la musique. L'ancien stockage Innioasis sera effacé : copiez d'abord ses fichiers sur un ordinateur (lecteur Old Storage). Le lecteur redémarre.
+Set Up Internal Storage?	Configurer le stockage interne ?
+Set Up Now	Configurer maintenant
+Not Enough Space for That File	Pas assez de place pour ce fichier
+Use system.img from the Innioasis zip (about {} MB), or copy it into a folder named Firmware on the SD card.	Utilisez system.img du zip Innioasis (environ {} Mo), ou copiez-le dans un dossier nommé Firmware sur la carte SD.
+Needs repair	Réparation nécessaire
+Check it on a computer	Vérifiez-la sur un ordinateur
+Not playing	Lecture impossible
+Fixes the card so music can be added again. Damaged files may be shortened or removed; the rest stays. Keep the player charging or above {} %.	Répare la carte pour y ajouter de la musique. Les fichiers abîmés peuvent être raccourcis ou supprimés. Lecteur branché ou chargé à plus de {} %.
+Repair SD Card?	Réparer la carte SD ?
+Repair	Réparer
+
+# Updates and About
+Look for a new version of Y2Linux and install it over Wi-Fi.	Cherche une nouvelle version de Y2Linux et l'installe par Wi-Fi.
+Update available	Mise à jour disponible
+Software Update	Mise à jour
+Reset & Maintenance	Reset
+About	À propos
+The name cars, phones and headphones show for this player.	Le nom affiché par les voitures, téléphones et casques pour ce lecteur.
+Up to date	À jour
+Name	Nom
+What cars and headphones show (empty: Y2Linux)	Ce qu'affichent voitures et casques (vide : Y2Linux)
+Save	Enregistrer
+Error Reports	Rapports d'erreurs
+Last report (sent by you) waiting to send.	Dernier rapport (envoyé par vous) en attente d'envoi.
+Send Error Reports	Envoyer les rapports d'erreurs
+What Is Sent	Ce qui est envoyé
+Send Report Now	Envoyer le rapport maintenant
+Save Report	Enregistrer le rapport
+Install ID	ID d'installation
+Give this ID when you report a problem.	Indiquez cet ID quand vous signalez un problème.
+Saves the logs to Internal Storage or the SD card for you to send.	Enregistre les journaux sur le stockage interne ou la carte SD pour que vous les envoyiez.
+What Is Saved	Ce qui est enregistré
+Last report saved to Internal Storage, Error Reports folder.	Dernier rapport enregistré dans le stockage interne, dossier Error Reports.
+The player's logs, settings and hardware details. Never your music, names, Wi-Fi, Bluetooth or accounts. Attach the file to an issue on GitHub.	Les journaux, réglages et détails matériels du lecteur. Jamais votre musique, vos noms, Wi-Fi, Bluetooth ou comptes. Joignez le fichier à un ticket sur GitHub.
+If something goes wrong, the player can send a report over Wi-Fi: logs and technical details, never your music, names or accounts. Change it in About & Updates.	En cas de problème, le lecteur peut envoyer un rapport par Wi-Fi : journaux et détails techniques, jamais votre musique, vos noms ou comptes. Modifiable dans À propos et mises à jour.
+Help Improve Y2Linux?	Aider à améliorer Y2Linux ?
+No Thanks	Non merci
+Send Reports	Envoyer les rapports
+Collect	Collecter
+Clean	Nettoyer
+Send	Envoyer
+Collecting Logs	Collecte des journaux
+Starting…	Démarrage…
+The player's logs, settings and hardware details.	Les journaux, réglages et détails matériels du lecteur.
+This takes about ten seconds.	Cela prend environ dix secondes.
+Removing Personal Details	Suppression des données personnelles
+Wi-Fi, Bluetooth, accounts and music names are taken out.	Wi-Fi, Bluetooth, comptes et noms de musique sont retirés.
+A few seconds left	Encore quelques secondes
+Sending the Report	Envoi du rapport
+Saving to SD Card	Enregistrement sur la carte SD
+Into the Error Reports folder.	Dans le dossier Error Reports.
+Device	Appareil
+The version of Reborn, the player's software.	La version de Reborn, le logiciel du lecteur.
+Licenses	Licences
+Wi-Fi Needs the Radio Firmware	Le Wi-Fi nécessite le firmware radio
+Connect the player to a computer and copy system.img from the Innioasis Y2 firmware package to the Firmware drive.	Connectez le lecteur à un ordinateur et copiez system.img du paquet de firmware Innioasis Y2 sur le lecteur Firmware.
+That File Isn't the Y2 Firmware	Ce fichier n'est pas le firmware du Y2
+Use system.img from the Innioasis Y2 firmware package (v{}). Delete the copied file and copy the right one.	Utilisez system.img du paquet de firmware Innioasis Y2 (v{}). Supprimez le fichier copié et copiez le bon.
+Downloading {} Beta {}	Téléchargement de {} Beta {}
+Checking {} Beta {}	Vérification de {} Beta {}
+Download	Téléchargement
+Check	Vérification
+Install	Installation
+About {} seconds left	Environ {} secondes restantes
+Making sure the download is complete and genuine.	Vérification que le téléchargement est complet et authentique.
+This takes a few seconds.	Cela prend quelques secondes.
+Ready to Install	Prêt à installer
+Version {} Beta {} is downloaded. The player restarts to install it. It takes about a minute.	La version {} Beta {} est téléchargée. Le lecteur redémarre pour l'installer. Cela prend environ une minute.
+Install Now	Installer maintenant
+Cancel Update	Annuler la mise à jour
+Update Notifications	Notifications de mise à jour
+What's New	Nouveautés
+What's new	Nouveautés
+Preparing to Install…	Préparation de l'installation…
+Keep the player charging	Gardez le lecteur en charge
+{}% left. Charge soon to keep playing.	Il reste {}%. Rechargez bientôt pour continuer à écouter.
+Battery Low	Batterie faible
+Battery low	Batterie faible
+Battery {}%	Batterie {}%
+Couldn't reach the update server. Try again in a moment.	Impossible de joindre le serveur de mises à jour. Réessayez dans un instant.
+Wheel	Molette
+Read     Back	Lire     Retour
+
+# Quick menu, USB, power
+Quick Menu	Menu rapide
+Restart	Redémarrer
+Hold to Turn Off	Maintenir pour éteindre
+Power Off	Éteindre
+Turn the wheel, then Select	Tournez la molette, puis Valider
+Connected to a computer	Connecté à un ordinateur
+Copying files from the computer…	Copie des fichiers depuis l'ordinateur…
+Computer	Ordinateur
+USB File Transfer	Transfert USB
+Open Y2 on your computer to copy music.	Ouvrez Y2 sur votre ordinateur pour copier de la musique.
+Stop	Arrêter
+
+# Radio
+Favorites	Favoris
+Favorite	Favori
+Popular	Populaires
+Most listened worldwide	Les plus écoutées dans le monde
+Countries	Pays
+Stations from every country	Stations de tous les pays
+Jazz, rock, news and more	Jazz, rock, infos et plus
+Find a station by name	Trouver une station par son nom
+My Stations	Mes stations
+Your .m3u and .pls lists	Vos listes .m3u et .pls
+FM Radio	Radio FM
+Internet Radio	Radio internet
+Stations from around the world	Stations du monde entier
+Search Again	Relancer la recherche
+Find stations here	Trouvez des stations ici
+Searching for Stations… {}%	Recherche de stations… {}%
+Wired headphones are the antenna: keep them plugged in.	Le casque filaire sert d'antenne : gardez-le branché.
+No FM Stations Found	Aucune station FM trouvée
+Plug in wired headphones – their cable is the antenna – stretch the cable out, then search again.	Branchez un casque filaire (son câble sert d'antenne), tendez le câble, puis relancez la recherche.
+Hide FM Radio	Masquer la radio FM
+Radio needs the internet	La radio nécessite internet
+No stations yet	Pas encore de stations
+Station Info	Infos de la station
+Country	Pays
+Language	Langue
+Votes	Votes
+Homepage	Site web
+LIVE	En direct
+Live	En direct
+
+# Wi-Fi share, Last.fm, playlists
+Home Menu	Menu d'accueil
+Browsing	Navigation
+Copy music from a phone	Copie depuis téléphone
+Wi-Fi Share	Partage Wi-Fi
+Copy music over Wi-Fi	Copie par Wi-Fi
+Scan the code, or open	Scannez le code, ou ouvrez
+on the same Wi-Fi.	sur le même Wi-Fi.
+Then enter the code	Puis saisissez le code
+{} files received	{} fichiers reçus
+Stop Sharing	Arrêter le partage
+Wi-Fi Share Needs Wi-Fi	Le partage Wi-Fi nécessite le Wi-Fi
+Connect the player to the same network as your phone or computer.	Connectez le lecteur au même réseau que votre téléphone ou ordinateur.
+Scan a code	Scanner un code
+Connect with Your Phone	Se connecter avec votre téléphone
+Sign In with Password	Se connecter avec un mot de passe
+Also Write .scrobbler.log	Écrire aussi .scrobbler.log
+Sign in to Last.fm	Connexion à Last.fm
+Account	Compte
+Show Now Playing	Afficher En lecture
+{} plays waiting	{} lectures en attente
+Send Now	Envoyer maintenant
+Disconnect	Déconnecter
+New Playlist	Nouvelle playlist
+New Playlist…	Nouvelle playlist…
+Name it, then add songs from anywhere	Nommez-la, puis ajoutez des titres de n'importe où
+Missing Song	Titre manquant
+Not on the player	Absent du lecteur
+{} not on the player	{} absent du lecteur
+Add to Playlist	Ajouter à une playlist
+Songs are added at the end.	Les titres sont ajoutés à la fin.
+Playlist name	Nom de la playlist
+Create	Créer
+
+# Service
+Pause and rest the player	Met le lecteur en pause et en veille
+Sleep	Veille
+Run read-only checks	Lancer des vérifications en lecture seule
+Health	État
+Network	Réseau
+
+# Buttons and wheel
+Buttons	Boutons
+Hold Time	Appui long
+Fast Scrolling	Défil. rapide
+Wheel Click	Clic de la molette
+Haptics	Retour haptique
+How long you hold a button before its hold action starts.	Durée d'appui avant le déclenchement de l'action longue.
+What each button does in menus, on Now Playing and with the screen off.	Le rôle de chaque bouton dans les menus, sur En lecture et écran éteint.
+Albums A to Z by title, or each artist's albums together.	Albums de A à Z par titre, ou les albums de chaque artiste ensemble.
+By Title	Par titre
+Sort Albums	Tri des albums
+Oldest First	Plus anciens d'abord
+Artist's Albums	Albums par artiste
+All Artists	Tous les artistes
+Artists List	Liste des artistes
+Letters Start	Début des lettres
+Letters Stay	Durée des lettres
+How long the letter stays after you stop. Turning back meanwhile goes by letter.	Durée d'affichage de la lettre après l'arrêt. Tourner en sens inverse avance par lettre.
+Letters in Album Views	Lettres (albums)
+Whether Albums and Cover Flow step by letter on a fast spin.	Si Albums et Cover Flow avancent par lettre lors d'un tour rapide.
+Reborn Default is always here to go back to.	La disposition par défaut reste toujours disponible.
+Layout	Disposition
+As Reborn Default	Comme défaut
+In Menus	Dans les menus
+On Now Playing	Sur En lecture
+Screen Off	Écran éteint
+A light tick on each button press.	Un léger tic à chaque appui.
+Light	Léger
+Strong	Fort
+With the screen off. Power always wakes the player.	Écran éteint. Le bouton Power réveille toujours le lecteur.
+With the screen off. Power and the centre button wake the player.	Écran éteint. Power et le bouton central réveillent le lecteur.
+One Hand	Une main
+{} buttons changed	{} boutons modifiés
+lists and pages	listes et pages
+Fast Forward	Avance rapide
+Turn to pick a button, or press it. Select changes it.	Tournez pour choisir un bouton, ou appuyez dessus. Valider le modifie.
+in the pocket	dans la poche
+Play/Pause	Lecture/Pause
+Nothing	Rien
+Changed	Modifié
+while it plays	pendant la lecture
+Wheel Clockwise	Molette sens horaire
+Turn	Tourner
+What Next does in menus.	Le rôle de Suivant dans les menus.
+Straight to Home.	Directement à l'accueil.
+As in Menus	Comme dans les menus
+With the screen off only Play/Pause and the volume buttons work.	Écran éteint, seuls Lecture/Pause et les boutons de volume fonctionnent.
+Pocket	Poche
+Wheel Seeks	La molette avance
+Use Default	Utiliser le défaut
+Which places Home shows, and in which order.	Quelles entrées l'accueil affiche, et dans quel ordre.
+With Smooth Scrolling, rows slide when a list scrolls, which is easier to follow. Off, lists jump a row at a time, which some people find calmer and faster. Out of the box: On.	Avec le défilement fluide, les lignes glissent quand une liste défile, ce qui est plus facile à suivre. Désactivé, les listes sautent d'une ligne à la fois, ce que certains trouvent plus calme et plus rapide. Par défaut : activé.
+Restore Default	Rétablir le défaut
+Hold the centre button on an item to move it.	Maintenez le bouton central sur un élément pour le déplacer.
+
+# Boot, power and charging
+Starting System	Démarrage du système
+Setting the Clock	Réglage de l'horloge
+Starting Wi-Fi	Démarrage du Wi-Fi
+Starting Reborn	Démarrage de Reborn
+Couldn't Start	Démarrage impossible
+Hold Power for {} seconds,	Maintenez Power {} secondes,
+then turn it on again.	puis rallumez-le.
+Saving Your Place	Sauvegarde de votre position
+Closing	Fermeture
+Shutting Down	Extinction
+Battery Empty	Batterie vide
+Your place is saved. Charge to continue.	Votre position est sauvegardée. Rechargez pour continuer.
+Charging	En charge
+Hold Power to turn on	Maintenez Power pour allumer
+Charged	Chargé
+Charging Paused	Charge en pause
+Battery too low to start	Batterie trop faible pour démarrer
+Preparing Storage	Préparation du stockage
+Setting Up Storage	Configuration du stockage
+Keeping Your Old Files	Conservation de vos anciens fichiers
+Preparing Internal Storage	Préparation du stockage interne
+Moving Your Old Files	Déplacement de vos anciens fichiers
+Internal Storage Ready	Stockage interne prêt
+Starting Power	Démarrage de l'alimentation
+Starting Bluetooth	Démarrage du Bluetooth
+Starting Connectivity	Démarrage de la connectivité
+Loading Music Library	Chargement de la bibliothèque
+Starting Audio	Démarrage de l'audio
+Release to start	Relâchez pour démarrer
+
+# Last.fm and radio genres
+1  Point your phone's	1  Pointez la caméra
+   camera at the code.	   de votre téléphone sur le code.
+2  Allow Y2Reborn.	2  Autorisez Y2Reborn.
+3  This page continues	3  Cette page continue
+   by itself.	   toute seule.
+News	Infos
+
+# Language setting
+The language of menus and messages. Music keeps its own names.	La langue des menus et des messages. La musique garde ses noms.
+
+# --- Aides des réglages (courtes)
+The network for updates, radio, Wi-Fi Share, Last.fm and the clock.	Réseau pour mises à jour, radio, partage Wi-Fi, Last.fm et horloge.
+The equalizer, the volume, what plays between songs and where.	Égaliseur, volume, enchaînement des titres et sortie audio.
+Brightness, when the screen turns off, the skin and list motion.	Luminosité, veille de l'écran, thème et animations.
+What the buttons do, the hold time, wheel clicks and vibration.	Rôle des boutons, appui long, clics de la molette et vibration.
+Home, how lists are sorted, storage, Wi-Fi Share and Last.fm.	Accueil, tris, stockage, partage Wi-Fi et Last.fm.
+How music is sent to Bluetooth headphones and speakers.	Façon dont la musique est envoyée aux casques et enceintes Bluetooth.
+Lowers the quality by itself when the connection weakens, so music doesn't cut out.	Baisse la qualité seule si la connexion faiblit, pour éviter les coupures.
+High sounds better but needs a stronger connection and uses more battery.	Haute : meilleur son, mais connexion plus forte et plus de batterie.
+Higher sounds better but needs a stronger connection. Keep the player close.	Plus haut : meilleur son, mais connexion plus forte. Gardez le lecteur proche.
+Plays every song about equally loud, so quiet albums need no turning up.	Même volume pour tous les titres : plus besoin de monter le son.
+Moves the sound towards the left or the right ear.	Déplace le son vers l'oreille gauche ou droite.
+What happens between songs: no gap, or a crossfade.	Entre deux titres : sans pause ou en fondu enchaîné.
+The end of a song fades into the start of the next one.	La fin d'un titre se fond dans le début du suivant.
+Music plays from the headphone jack, or the speaker while nothing is plugged in.	Lecture sur la prise casque, ou le haut-parleur si rien n'est branché.
+Plays on the built-in speaker while no headphones are plugged in.	Joue sur le haut-parleur tant qu'aucun casque n'est branché.
+How strongly the jack drives your headphones. Higher suits big headphones.	Puissance de la prise casque. Plus haut pour les grands casques.
+A small difference in the treble from the player's DAC chip.	Petite différence dans les aigus, selon le filtre de la puce DAC.
+Lists glide from row to row, in skins too. Off: rows jump.	Les listes défilent en douceur, thèmes compris. Désactivé : saut de ligne.
+A soft tick on each wheel step while no music plays.	Un léger tic à chaque cran de molette quand rien ne joue.
+A short buzz on each button press.	Courte vibration à chaque appui sur un bouton.
+Whether a list goes on at the top after its last row.	La liste reprend-elle en haut après sa dernière ligne ?
+When a fast spin steps through long lists by letter, and for how long.	Quand un tour rapide saute par lettre dans les longues listes, et combien de temps.
+How fast you spin before a long list steps by letter. Easier: a gentle spin.	Vitesse de rotation avant le saut par lettre. Facile : un tour doux suffit.
+How albums, artists and audiobooks are listed and sorted.	Affichage et tri des albums, artistes et livres audio.
+Albums and audiobooks as covers sliding past, or as a list.	Albums et livres audio en pochettes qui défilent, ou en liste.
+How an artist's albums are ordered, on their page and in Albums by artist.	Ordre des albums d'un artiste, sur sa page et dans Albums par artiste.
+Everyone who sings on a song, or only each album's artist.	Tous les artistes d'un titre, ou seulement celui de l'album.
+A series as one row that opens its books, in series order.	Une série en une seule ligne qui ouvre ses livres, dans l'ordre.
+Whether Radio offers FM. Turn it off on a player that receives no FM.	Radio FM proposée ou non. À désactiver si le lecteur ne reçoit pas la FM.
+How full Internal Storage and the SD card are, and the SD card's tools.	Remplissage du stockage interne et de la carte SD, et outils de la carte.
+Copy music from a phone or computer over Wi-Fi, without a cable.	Copier de la musique depuis un téléphone ou un ordinateur, sans câble.
+Send what you listen to to your Last.fm profile.	Envoie vos écoutes vers votre profil Last.fm.
+Where you are, for the clock.	Votre position, pour l'horloge.
+Send the player's logs to the developer when something goes wrong.	Envoie les journaux au développeur en cas de problème.
+Reset settings, forget networks or pairings, rebuild the library or clear the cache.	Réinitialiser, oublier réseaux et appairages, reconstruire la bibliothèque, vider le cache.
+The version, the player's details and the licenses.	Version, détails du lecteur et licences.
+Every Reborn setting goes back to how it came. Music and playlists stay.	Tous les réglages reviennent à leur valeur d'origine. Musique et playlists conservées.
+Removes the saved networks and their passwords.	Supprime les réseaux enregistrés et leurs mots de passe.
+Removes every pairing. Pair your headphones again afterwards.	Supprime tous les appairages. Il faudra réassocier vos casques.
+Forgets the library and reads every music file again. Takes a while.	Efface la bibliothèque et relit tous les fichiers. Prend un moment.
+Removes saved copies of covers. They come back as you browse.	Supprime les pochettes en cache. Elles reviennent en naviguant.
+The licenses of Reborn and the system's parts.	Licences de Reborn et des composants du système.
+Which button does what. Power always sleeps, wakes and opens the Quick Menu.	Rôle de chaque bouton. Power met en veille, réveille et ouvre le menu rapide.
+# --- Aides détaillées
+Bluetooth sends music in a codec: SBC works with everything, AAC suits AirPods and iPhones' headphones, LDAC suits Sony headphones. Auto picks the best one both sides support, and is the right choice for most people.	Le Bluetooth envoie la musique dans un codec : SBC convient à tout, AAC aux AirPods et casques d'iPhone, LDAC aux casques Sony. Auto choisit le meilleur codec commun, ce qui convient à la plupart des gens.
+Auto lets the player and the headphones agree on the best codec they share. Choose a codec yourself only if one sounds better to you or a device misbehaves with the automatic choice. A change applies when nothing plays; the headphones reconnect once.	Auto laisse le lecteur et le casque choisir le meilleur codec commun. Choisissez-en un vous-même seulement s'il sonne mieux ou si un appareil pose problème. Le changement s'applique à l'arrêt ; le casque se reconnecte une fois.
+High encodes the music with more effort and at up to 320 kbit/s. That keeps the processor busier, so the battery drains faster and the player gets warmer. Standard is the default.	Haute encode la musique avec plus d'effort, jusqu'à 320 kbit/s. Le processeur travaille plus : batterie plus sollicitée et lecteur plus chaud. Standard est le réglage par défaut.
+LDAC's highest quality needs the headphones close and little Wi-Fi around. If the music cuts out, choose a lower quality or turn Auto Rate on.	La qualité maximale du LDAC demande un casque proche et peu de Wi-Fi alentour. Si la musique coupe, choisissez une qualité plus basse ou activez Débit auto.
+The equalizer makes some frequencies louder or quieter: more bass, clearer voices, less harsh treble. A headphone profile corrects a known model of headphones. The speaker, the headphone jack and each Bluetooth device keep an equalizer of their own, and the player switches by itself.	L'égaliseur renforce ou atténue certaines fréquences : plus de basses, voix plus claires, aigus moins agressifs. Un profil de casque corrige un modèle connu. Le haut-parleur, la prise casque et chaque appareil Bluetooth gardent leur propre égaliseur, et le lecteur bascule seul.
+Many music files carry how loud they were mastered (ReplayGain). With this on, the player evens those differences out, so a quiet old album and a loud new one play at about the same volume. Files without that information play as they are.	Beaucoup de fichiers indiquent leur niveau sonore (ReplayGain). Activé, le lecteur égalise ces écarts : un vieil album discret et un titre récent fort jouent à peu près au même volume. Les fichiers sans cette information restent tels quels.
+Balance makes one side quieter, for hearing that differs between the ears or headphones that are louder on one side. The centre plays both sides equally.	La balance baisse un côté, pour une audition différente entre les oreilles ou un casque plus fort d'un côté. Au centre, les deux côtés jouent pareil.
+Some albums are recorded as one stream: live concerts, DJ mixes, classical works. Gapless Playback plays one song straight into the next without the short silence between files.	Certains albums sont enregistrés d'un seul flux : concerts, mix DJ, classique. La lecture sans coupure enchaîne les titres sans le court silence entre fichiers.
+Crossfade overlaps songs: the end of one fades out while the next fades in, as on the radio. It suits playlists of single songs; on albums that run into each other, Gapless Playback is the better choice.	Le fondu enchaîné superpose les titres : la fin de l'un s'éteint pendant que le suivant monte, comme à la radio. Idéal pour des playlists de titres isolés ; pour des albums enchaînés, préférez la lecture sans coupure.
+With this on, music plays from the player's own speaker when nothing is in the headphone jack. Off, the player stays silent until headphones are plugged in.	Activé, la musique sort du haut-parleur du lecteur quand la prise casque est vide. Désactivé, le lecteur reste muet tant qu'aucun casque n'est branché.
+The DAC filter shapes the very top of the treble. The differences are small and many people hear none. Fast is the usual choice; Slow sounds a little softer; NOS leaves the filter out.	Le filtre DAC façonne l'extrême aigu. Les écarts sont faibles et beaucoup n'entendent rien. Rapide est le choix usuel ; Lent sonne un peu plus doux ; NOS supprime le filtre.
+The screen turns off after this long without a button press; the music plays on. A short time saves battery. Never keeps the screen on and drains the battery faster.	L'écran s'éteint après ce délai sans appui ; la musique continue. Un délai court économise la batterie. Jamais garde l'écran allumé et vide la batterie plus vite.
+Reborn and Reborn Light are the player's own looks. Skins change everything you see, from Home to Now Playing; the player comes with several, and more can be copied into the Skins folder on Internal Storage.	Reborn et Reborn Light sont les looks du lecteur. Les thèmes changent tout, de l'Accueil à En lecture ; plusieurs sont fournis, et d'autres se copient dans le dossier Skins du stockage interne.
+With Smooth Scrolling, rows slide when a list scrolls, which is easier to follow. Off, lists jump a row at a time, which some people find calmer and faster.	Avec le défilement fluide, les lignes glissent, ce qui est plus facile à suivre. Désactivé, les listes sautent d'une ligne, ce que certains trouvent plus calme et plus rapide.
+Choose a ready-made layout or change single buttons. Changes stay a draft until you save them, and a new layout must be confirmed with the new buttons, so you can always get back.	Choisissez une disposition prête ou modifiez des boutons. Les changements restent un brouillon jusqu'à l'enregistrement, et une nouvelle disposition se confirme avec les nouveaux boutons : vous pouvez toujours revenir en arrière.
+Wheel Click plays a quiet tick for each step of the wheel, as on a classic iPod. It stays silent while music plays, so it never sounds over your songs.	Le clic de molette joue un léger tic à chaque cran, comme sur un iPod classique. Il se tait pendant la musique, sans jamais couvrir vos titres.
+Haptics lets the player buzz briefly when you press a button, so you feel each press. It costs a little battery.	Le retour haptique fait vibrer brièvement le lecteur à chaque appui. Il consomme un peu de batterie.
+With wrap around, turning past the last row of a list goes back to the first. Menus Only does it in Home, Music and Settings; the library's long lists stop at their ends.	Avec le bouclage, tourner après la dernière ligne ramène à la première. Menus seuls : Accueil, Musique et Réglages ; les longues listes de la bibliothèque s'arrêtent à leurs bouts.
+Spin the wheel quickly in Songs, Artists, Albums or Folders and the list steps a letter at a time. Easier brings the letters with a gentler, shorter spin; Harder needs a quicker, longer one, so a quick turn still moves row by row.	Tournez vite la molette dans Titres, Artistes, Albums ou Dossiers : la liste avance lettre par lettre. Facile : un tour plus doux et plus court suffit ; Difficile : plus rapide et plus long, un tour vif reste donc ligne par ligne.
+While the letter shows, each step of the wheel goes to the next or the previous letter, so you can turn back when you went past the one you wanted. Longer gives you more time to turn back; shorter returns to rows sooner.	Tant que la lettre s'affiche, chaque cran passe à la lettre suivante ou précédente : vous pouvez revenir si vous avez dépassé la bonne. Plus long laisse plus de temps ; plus court revient plus vite aux lignes.
+Off, Albums and Cover Flow never jump by letter: a fast spin moves two albums at a time, so you can browse by the covers. The other long lists keep their letters.	Désactivé, Albums et Cover Flow ne sautent jamais par lettre : un tour rapide avance de deux albums, pour parcourir les pochettes. Les autres longues listes gardent leurs lettres.
+Cover Flow shows albums as covers you turn through with the wheel. Off, Albums is a list with small covers, which is quicker in a large library.	Cover Flow montre les albums en pochettes que l'on fait défiler à la molette. Désactivé, Albums est une liste à petites pochettes, plus rapide dans une grande bibliothèque.
+All Artists lists everyone named on a song, guests included. Album Artists lists only the artist each album belongs to, which keeps a large library shorter.	Tous les artistes liste chaque nom d'un titre, invités compris. Artistes d'album ne liste que l'artiste de chaque album, ce qui raccourcit une grande bibliothèque.
+The player looks for new and changed music by itself after a computer or Wi-Fi Share has copied files. Scan for Music reads every folder again, for when something is missing; in a large library it takes a few minutes.	Le lecteur détecte seul la musique nouvelle ou modifiée après une copie depuis un ordinateur ou le partage Wi-Fi. Scanner relit tous les dossiers si quelque chose manque ; dans une grande bibliothèque, cela prend quelques minutes.
+# --- Réglages: libellés
+Lists Wrap Around	Boucle
+Menus Only	Menus seuls
+Every list stops at its ends.	Chaque liste s'arrête à ses extrémités.
+Home, Music and Settings go round; the library stops at its ends.	Accueil, Musique et Réglages bouclent ; la bibliothèque s'arrête.
+Every list goes round, the library too.	Toutes les listes bouclent, bibliothèque comprise.
+Cover Flow	Cover Flow
+By Artist	Par artiste
+Album Artists Only	Artistes d'album
+Newest First	Récents d'abord
+By release year, the first album at the top.	Par année de sortie, le plus ancien en haut.
+By release year, the latest album at the top.	Par année de sortie, le plus récent en haut.
+By album title.	Par titre d'album.
+No buzz.	Aucune vibration.
+A firm tick on each button press.	Un tic net à chaque appui.
+Search for stations	Chercher des stations
+Search for Stations	Chercher des stations
+Set Date & Time	Date et heure
+Edit Search	Modifier la recherche
+All Songs	Tous les titres
+Go to Playlist	Aller à la playlist
+Go to Folder	Aller au dossier
+Go to Search	Aller à la recherche
+Go to Genre	Aller au genre
+Go to Songs	Aller aux titres
+Mark as Not Finished	Marquer non terminé
+Save Changes	Enregistrer
+Discard Changes	Annuler les changements
+Delete This Layout	Supprimer cette disposition
+Back to Reborn Default	Retour à la disposition par défaut
+Nothing Playing	Rien en lecture
+Choose an album, artist or song to start listening.	Choisissez un album, un artiste ou un titre.
+Browse Music	Parcourir
+Loading lyrics…	Chargement des paroles…
+Unable to read lyrics	Paroles illisibles
+No lyrics found	Aucune parole trouvée
+Playback stopped	Lecture arrêtée
+End of Chapter	Fin du chapitre
+End of Song	Fin du titre
+End of Book	Fin du livre
+End of Queue	Fin de la file
+Power Off?	Éteindre ?
+Your queue and position are saved.	Votre file et votre position sont enregistrées.
+Sign In	Connexion
+Other Network	Autre réseau
+Rename Playlist	Renommer la playlist
+Network name	Nom du réseau
+Run Checks	Lancer les tests
+Latest Result	Dernier résultat
+Network Check	Test réseau
+Build Information	Version du système
+
+# --- Réinitialisation (libellés courts: la colonne des thèmes est étroite)
+Reset Reborn Settings	Reset réglages
+Music and playlists stay	Musique conservée
+Forget Wi-Fi Networks	Oublier Wi-Fi
+Saved passwords are removed	Réseaux effacés
+Remove Bluetooth Pairings	Reset Bluetooth
+Pair your devices again	Ré-associer ensuite
+Rebuild Music Library	Reset biblio
+Re-read every music file	Relit la musique
+Clear Cache	Vider le cache
+Removes saved artwork copies	Efface les pochettes
+# --- Date et heure
+With Wi-Fi the player sets the time by itself.	Avec le Wi-Fi, l'heure se règle seule.
+{} Jan {}, {}:{}	{} janv. {}, {}:{}
+{} Feb {}, {}:{}	{} févr. {}, {}:{}
+{} Mar {}, {}:{}	{} mars {}, {}:{}
+{} Apr {}, {}:{}	{} avr. {}, {}:{}
+{} May {}, {}:{}	{} mai {}, {}:{}
+{} Jun {}, {}:{}	{} juin {}, {}:{}
+{} Jul {}, {}:{}	{} juil. {}, {}:{}
+{} Aug {}, {}:{}	{} août {}, {}:{}
+{} Sep {}, {}:{}	{} sept. {}, {}:{}
+{} Oct {}, {}:{}	{} oct. {}, {}:{}
+{} Nov {}, {}:{}	{} nov. {}, {}:{}
+{} Dec {}, {}:{}	{} déc. {}, {}:{}
+
+# --- Wi-Fi, Bluetooth et états
+Everywhere	Partout
+Other Network…	Autre réseau…
+Getting network address…	Adresse réseau…
+Checking password…	Vérification du mot de passe…
+Searching for networks…	Recherche de réseaux…
+Searching…	Recherche…
+Wi-Fi Is Starting…	Wi-Fi en démarrage…
+Wi-Fi becomes available a few seconds after the player starts.	Le Wi-Fi sera disponible quelques secondes après le démarrage.
+Bluetooth Is Starting…	Bluetooth en démarrage…
+Bluetooth becomes available a few seconds after the player starts.	Le Bluetooth sera disponible quelques secondes après le démarrage.
+Bluetooth Is Off	Bluetooth désactivé
+Turn it on to listen with wireless headphones.	Activez-le pour écouter avec un casque sans fil.
+Not in range	Hors de portée
+No internet	Pas d'internet
+Not supported	Non pris en charge
+WPA3 only	WPA3 seul
+Needs a login	Connexion requise
+Unsupported security	Sécurité non prise en charge
+No networks found. Move closer to your router and search again.	Aucun réseau. Rapprochez-vous du routeur et relancez la recherche.
+Network not found. Move closer and try again.	Réseau introuvable. Rapprochez-vous et réessayez.
+Couldn't search. Try again.	Recherche impossible. Réessayez.
+Connected to Wi-Fi, but couldn't get a network address.	Connecté au Wi-Fi, mais sans adresse réseau.
+Network connected, but internet name lookup isn't working.	Réseau connecté, mais la résolution des noms échoue.
+No devices found. Put your headphones in pairing mode.	Aucun appareil. Mettez votre casque en mode association.
+No Bluetooth audio device connected. Pair a device to listen wirelessly.	Aucun appareil audio Bluetooth connecté. Associez-en un pour écouter sans fil.
+Finishing pairing…	Fin de l'association…
+Connecting audio…	Connexion audio…
+Not connected	Non connecté
+Use for Audio	Utiliser pour l'audio
+Connect Automatically	Connexion auto
+Forget Device	Oublier l'appareil
+Change Password	Changer le mot de passe
+Forget Network	Oublier le réseau
+Bluetooth Codec	Codec Bluetooth
+SBC Auto Rate	SBC débit auto
+AAC Quality	Qualité AAC
+AAC Auto Rate	AAC débit auto
+LDAC Quality	Qualité LDAC
+LDAC Auto Rate	LDAC débit auto
+# --- Démarrage, veille, stockage, mises à jour
+Loading…	Chargement…
+Checking…	Vérification…
+Working…	En cours…
+Finishing…	Fin…
+Setting up…	Configuration…
+Starting system	Démarrage du système
+Preparing storage	Préparation du stockage
+Setting up storage	Configuration du stockage
+Internal Storage ready	Stockage interne prêt
+Setting the clock	Réglage de l'horloge
+Starting power	Démarrage de l'alimentation
+Starting connectivity	Démarrage des connexions
+Loading music library	Chargement de la bibliothèque
+Starting audio	Démarrage de l'audio
+Saving your place	Enregistrement de la position
+Shutting down	Arrêt en cours
+Preparing to Sleep…	Mise en veille…
+Waking…	Réveil…
+Sleep Now	Veille
+Turn Off Screen	Éteindre l'écran
+Fully charged	Chargée
+Low Battery	Batterie faible
+Battery Critically Low	Batterie critique
+Checking Storage…	Vérification du stockage…
+Storage Almost Full	Stockage presque plein
+Storage Running Low	Stockage bientôt plein
+Storage Problem	Problème de stockage
+Not Set	Non défini
+Ready to install	Prêt à installer
+Checking the Update	Vérification de la mise à jour
+Downloading Update	Téléchargement de la mise à jour
+Downloading Update…	Téléchargement de la mise à jour…
+Checking for Updates…	Recherche de mises à jour…
+Check for Updates	Rechercher une mise à jour
+Update Available	Mise à jour disponible
+Update Now	Mettre à jour
+Finishing the Update…	Fin de la mise à jour…
+Connect the Charger	Branchez le chargeur
+Update Didn't Finish	Mise à jour interrompue
+Restart and Install	Redémarrer et installer
+Raise Volume	Augmenter le volume
+# --- Lecture, radio, divers
+Playback Speed	Vitesse de lecture
+Nothing Up Next	Rien ensuite
+Stop Radio	Arrêter la radio
+Back to Radio	Retour à la radio
+Loading Stations…	Chargement des stations…
+Couldn't Load Stations	Stations indisponibles
+Tuning in…	Syntonisation…
+Previous Chapter	Chapitre précédent
+Next Chapter	Chapitre suivant
+Sleeps after chapter	Veille après le chapitre
+Sleeps after song	Veille après le titre
+Sleeps after book	Veille après le livre
+Sleeps after queue	Veille après la file
+Release to cancel	Relâchez pour annuler
+Added to Favorites	Ajouté aux favoris
+Removed from Favorites	Retiré des favoris
+Clear Playlist	Vider la playlist
+Delete Playlist	Supprimer la playlist
+Remove from Playlist	Retirer de la playlist
+Looking for playlists…	Recherche de playlists…
+Select Songs…	Choisir des titres…
+Song Not Found	Titre introuvable
+Nothing Here	Rien ici
+Nothing waiting	Rien en attente
+Scanning…	Scan en cours…
+Scan Didn't Finish	Scan interrompu
+Sending…	Envoi…
+Refreshing Music…	Actualisation…
+Copying Files…	Copie des fichiers…
+Advanced USB Transfer	Transfert USB avancé
+Preparing PC Transfer…	Préparation du transfert…
+File Transfer Interrupted	Transfert interrompu
+Checking Connection…	Vérification de la connexion…
+Starting Wi-Fi Share…	Démarrage du partage Wi-Fi…
+Receiving…	Réception…
+
+# --- Niveaux
+Short	Court
+Easiest	Très facile
+Hardest	Très difficile
+Screen On	Écran allumé
+Turns the screen on again.	Rallume l'écran.

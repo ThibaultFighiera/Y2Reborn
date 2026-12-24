@@ -2,7 +2,8 @@
 
 A language is one text file of `English<TAB>translation` lines. No screen and no code changes.
 A language is a file you drop on the player; `assets/languages/template.tsv` lists every text to translate.
-No language is compiled into the player, so adding or fixing one never needs a new build.
+`assets/languages/fr.tsv` is a complete example (French). No language is compiled into the player,
+so adding or fixing one never needs a new build.
 
 ## Make a language
 
