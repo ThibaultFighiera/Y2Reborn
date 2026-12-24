@@ -230,3 +230,24 @@ fn commands_with_an_action_become_that_action() {
         assert_eq!(Command::from_key(command.key()), Some(command));
     }
 }
+
+#[test]
+fn screen_on_is_offered_lights_the_screen_and_may_be_given_in_the_dark() {
+    use Command as C;
+    use Control::*;
+    assert!(Command::OFFERED.contains(&C::ScreenOn));
+    assert_eq!(C::ScreenOn.actions(1), vec![Action::ScreenWake]);
+    // Nothing changes by default: the centre stays inert with the screen off.
+    let mut layout = Layout::default();
+    assert_eq!(
+        layout.resolve(Layer::ScreenOff, Select, Gesture::Press),
+        C::Nothing
+    );
+    // Given to a button, it works in the dark and the layout still passes the check.
+    layout.set(Layer::ScreenOff, Select, Gesture::Press, Some(C::ScreenOn));
+    assert_eq!(layout.check(), Ok(()));
+    assert_eq!(
+        layout.resolve(Layer::ScreenOff, Select, Gesture::Press),
+        C::ScreenOn
+    );
+}
